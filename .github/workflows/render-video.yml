@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   render:
@@ -40,8 +40,10 @@ jobs:
           done
       - name: Render sample episode
         run: PIPER_MODEL=voices/$(head -1 voices.txt).onnx python render.py sample_episode.json out/sample.mp4
-      - uses: actions/upload-artifact@v4
-        with:
-          name: video
-          path: out/
-          retention-days: 7
+      - name: Save renders to the renders branch
+        run: |
+          cd out
+          git init -q -b renders
+          git -c user.name="Box Score Trivia" -c user.email="bst-bot@users.noreply.github.com" add -A
+          git -c user.name="Box Score Trivia" -c user.email="bst-bot@users.noreply.github.com" commit -qm "Render $GITHUB_RUN_ID"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" renders
