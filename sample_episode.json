@@ -1,0 +1,118 @@
+{
+ "title": "Baseball Trivia Night",
+ "subtitle": "10 Questions from the Golden Era",
+ "sport": "Baseball",
+ "questions": [
+  {
+   "q": "Who threw the only perfect game in World Series history?",
+   "choices": [
+    "Don Larsen",
+    "Sandy Koufax",
+    "Cy Young",
+    "Bob Gibson"
+   ],
+   "answer": "Don Larsen",
+   "reveal": "Don Larsen did it for the Yankees in Game 5 of the 1956 World Series."
+  },
+  {
+   "q": "Which Yankees legend was nicknamed the Iron Horse?",
+   "choices": [
+    "Joe DiMaggio",
+    "Lou Gehrig",
+    "Mickey Mantle",
+    "Babe Ruth"
+   ],
+   "answer": "Lou Gehrig",
+   "reveal": "Gehrig played 2,130 straight games. Cal Ripken Jr. finally passed that streak in 1995."
+  },
+  {
+   "q": "Who was the last MLB player to hit .400 in a season?",
+   "choices": [
+    "Ted Williams",
+    "Tony Gwynn",
+    "George Brett",
+    "Rod Carew"
+   ],
+   "answer": "Ted Williams",
+   "reveal": "Ted Williams hit .406 in 1941. Nobody has reached .400 since."
+  },
+  {
+   "q": "In baseball slang, what is a can of corn?",
+   "choices": [
+    "An easy fly ball",
+    "A wild pitch",
+    "A broken bat",
+    "A bunt single"
+   ],
+   "answer": "An easy fly ball",
+   "reveal": "The story goes that old grocers tipped cans off high shelves and caught them easily."
+  },
+  {
+   "q": "How many career home runs did Babe Ruth hit?",
+   "choices": [
+    "660",
+    "714",
+    "755",
+    "762"
+   ],
+   "answer": "714",
+   "reveal": "Ruth's 714 stood until Hank Aaron passed it in 1974. Barry Bonds holds the record now with 762."
+  },
+  {
+   "q": "Johnny Vander Meer is the only pitcher to ever do what?",
+   "choices": [
+    "Throw back-to-back no-hitters",
+    "Win 40 games in a season",
+    "Strike out 25 in a game",
+    "Pitch every inning of a doubleheader"
+   ],
+   "answer": "Throw back-to-back no-hitters",
+   "reveal": "He did it in June 1938 for the Reds."
+  },
+  {
+   "q": "Which pitcher has the most career wins in MLB history?",
+   "choices": [
+    "Walter Johnson",
+    "Cy Young",
+    "Christy Mathewson",
+    "Greg Maddux"
+   ],
+   "answer": "Cy Young",
+   "reveal": "Cy Young won 511 games. The pitching award is named after him for a reason."
+  },
+  {
+   "q": "Who has the most career hits in MLB history?",
+   "choices": [
+    "Pete Rose",
+    "Ty Cobb",
+    "Hank Aaron",
+    "Derek Jeter"
+   ],
+   "answer": "Pete Rose",
+   "reveal": "Pete Rose finished with 4,256 hits. Ty Cobb is right behind him in second."
+  },
+  {
+   "q": "Who holds the record for most career stolen bases?",
+   "choices": [
+    "Lou Brock",
+    "Rickey Henderson",
+    "Ty Cobb",
+    "Tim Raines"
+   ],
+   "answer": "Rickey Henderson",
+   "reveal": "Rickey stole 1,406 bases, almost 500 more than anyone else."
+  },
+  {
+   "q": "Single, double, triple and homer in one game is called what?",
+   "choices": [
+    "A grand slam",
+    "Hitting for the cycle",
+    "A golden sombrero",
+    "A perfect game"
+   ],
+   "answer": "Hitting for the cycle",
+   "reveal": "It's about as rare as a no-hitter."
+  }
+ ],
+ "theme": "mlb"
+}
