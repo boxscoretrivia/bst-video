@@ -3,6 +3,7 @@ name: Render long-form video
 on:
   push:
     branches: [main]
+    paths: ['episodes/**']
   workflow_dispatch:
 
 permissions:
@@ -32,12 +33,6 @@ jobs:
             curl -sSfL "$base.onnx.json" -o voices/$v.onnx.json
           done < voices.txt
           ls -la voices
-      - name: Voice comparison clips
-        run: |
-          mkdir -p out
-          for v in $(cat voices.txt); do
-            echo "Question 4. Who was the last major leaguer to hit four hundred in a season? Is it A, Ted Williams; B, Tony Gwynn; C, George Brett; or D, Rod Carew?" | piper --model voices/$v.onnx --output_file out/voice-$v.wav --sentence_silence 0.25
-          done
       - name: Render sample episode
         run: PIPER_MODEL=voices/$(head -1 voices.txt).onnx python render.py sample_episode.json out/sample.mp4
       - name: Save renders to the renders branch
