@@ -281,7 +281,8 @@ def ts(sec):
 def description(ep, chapters, minutes):
     n = len(ep['questions'])
     lines = [ep.get('intro', ''), '',
-             'Play free daily sports trivia games (Scoregories, Daily Darts, Crosscourt): https://boxscoretrivia.com', '',
+             'Play free daily sports trivia games (Scoregories, Daily Darts, Crosscourt): https://boxscoretrivia.com',
+             'Daily 60-second trivia Shorts: https://www.youtube.com/@boxscoretrivia/shorts', '',
              'Chapters:'] + [f'{ts(t)} {label}' for t, label in chapters] + ['',
              'How many did you get? Tell me your score and your team in the comments.', '',
              ep.get('hashtags') or f"#{''.join(ch for ch in ep.get('sport', 'Sports') if ch.isalnum())}Trivia #SportsTrivia #TriviaNight"]
