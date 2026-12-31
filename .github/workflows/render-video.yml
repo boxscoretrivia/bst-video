@@ -5,39 +5,72 @@ on:
     branches: [main]
     paths: ['episodes/**']
   workflow_dispatch:
+    inputs:
+      episodes:
+        description: 'Episode files to render, space separated (e.g. episodes/nfl-01.json)'
+        required: true
 
 permissions:
   contents: write
 
+concurrency:
+  group: render
+  cancel-in-progress: false
+
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Pick episodes
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.episodes }}" ]; then
+            echo "list=${{ github.event.inputs.episodes }}" >> $GITHUB_OUTPUT
+          else
+            echo "list=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'episodes/*.json' | tr '\n' ' ')" >> $GITHUB_OUTPUT
+          fi
       - uses: actions/setup-python@v5
+        if: steps.pick.outputs.list != ''
         with:
           python-version: '3.11'
       - name: Install free tools (ffmpeg, Pillow, Piper TTS)
+        if: steps.pick.outputs.list != ''
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq
           pip install -q pillow piper-tts==1.2.0
-      - name: Download free voices
+      - name: Download the free voice
+        if: steps.pick.outputs.list != ''
         run: |
-          mkdir -p voices
-          while read v; do
-            [ -z "$v" ] && continue
-            lang=${v%%-*}; rest=${v#*-}; name=${rest%-*}; q=${rest##*-}; fam=${lang%%_*}
-            base="https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/$fam/$lang/$name/$q/$v"
-            curl -sSfL "$base.onnx" -o voices/$v.onnx
-            curl -sSfL "$base.onnx.json" -o voices/$v.onnx.json
-          done < voices.txt
-          ls -la voices
-      - name: Render sample episode
-        run: PIPER_MODEL=voices/$(head -1 voices.txt).onnx python render.py sample_episode.json out/sample.mp4
-      - name: Save renders to the renders branch
+          mkdir -p voices; v=$(head -1 voices.txt)
+          base="https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ryan/high/$v"
+          curl -sSfL "$base.onnx" -o voices/$v.onnx
+          curl -sSfL "$base.onnx.json" -o voices/$v.onnx.json
+      - name: Render and hand off for review
+        if: steps.pick.outputs.list != ''
+        run: |
+          URL=$(jq -r .url config/intake.json); KEY=$(jq -r .key config/intake.json)
+          mkdir -p out
+          for ep in ${{ steps.pick.outputs.list }}; do
+            name=$(basename "$ep" .json); dir="out/$name"
+            PIPER_MODEL=voices/$(head -1 voices.txt).onnx python render.py "$ep" "$dir"
+            m="$dir/meta.json"
+            curl -sS --fail-with-body -X POST "$URL" -H "x-bst-key: $KEY" \
+              -F "video=@$dir/video.mp4;type=video/mp4" -F "thumbnail=@$dir/thumb.jpg;type=image/jpeg" \
+              --form-string "title=$(jq -r .title $m)" --form-string "description=$(jq -r .description $m)" \
+              --form-string "sport=$(jq -r .sport $m)" --form-string "episode=$ep" \
+              --form-string "publish_at=$(jq -r .publish_at $m)" --form-string "minutes=$(jq -r .minutes $m)" \
+              --form-string "tags=$(jq -r .tags $m)" --form-string "questions=$(jq -r .questions $m)"
+            echo; echo "handed off $ep"
+          done
+      - name: Keep a copy on the renders branch
+        if: steps.pick.outputs.list != ''
         run: |
           cd out
+          find . -name '*.mp4' -size +95M -delete
           git init -q -b renders
           git -c user.name="Box Score Trivia" -c user.email="bst-bot@users.noreply.github.com" add -A
           git -c user.name="Box Score Trivia" -c user.email="bst-bot@users.noreply.github.com" commit -qm "Render $GITHUB_RUN_ID"

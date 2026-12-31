@@ -211,6 +211,8 @@ def spoken(s):
 def build(ep, out):
     tmp = tempfile.mkdtemp()
     segs = []  # (image_path, seconds)
+    chapters = []
+    def mark(label): chapters.append((sum(x for _, x in segs), label))
     audio = bytearray(); k = [0]
     def add(img, sec):
         p = os.path.join(tmp, f'f{len(segs):04d}.png'); img.save(p); segs.append((p, sec))
@@ -221,9 +223,11 @@ def build(ep, out):
         add(img, len(clip) / 2 / SR); audio.extend(clip)
 
     qs = ep['questions']; total = len(qs)
+    mark('Intro')
     say_over(title_card(ep, 'BOX SCORE TRIVIA', ep['title'], ep['subtitle'], 'Grab a pen and keep score'),
              ep.get('intro', f"Only true {ep['sport'].lower()} fans get all {total} of these. Grab a pen, keep score, and let's see how many you can get. Here we go."), 1.0)
     for n, q in enumerate(qs, 1):
+        if n == 1 or (n - 1) % 10 == 0: mark(f'Questions {n}-{min(n + 9, total)}')
         opts = '; '.join(f'{LETTERS[i]}, {c}' for i, c in enumerate(q['choices'][:-1])) + f'; or {LETTERS[len(q["choices"]) - 1]}, {q["choices"][-1]}?'
         say_over(question_card(ep, n, total, q, 'ask'), f"Question {n}. {q['q']} Is it {opts}", 0.5)
         for s in range(COUNTDOWN, 0, -1):
@@ -237,6 +241,7 @@ def build(ep, out):
         if n == total // 2 and total >= 8:
             say_over(title_card(ep, 'HALFTIME', f'{n} down, {total - n} to go', 'How many have you got so far?', 'Keep score: tell us in the comments'),
                      f"That's halftime. {n} down, {total - n} to go. How many have you got so far? Keep that number, the back half gets tougher.", 0.8)
+    mark('Final score')
     say_over(title_card(ep, 'FINAL SCORE', 'How many did you get?', 'Tell me your score and your team in the comments.', 'Play free daily games: boxscoretrivia.com'),
              ep.get('outro', f"That's all {total}. How many did you get? Tell me your score, and your team, in the comments. And if you want more, play our free daily games at box score trivia dot com."), 2.0)
 
@@ -251,10 +256,41 @@ def build(ep, out):
                     '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-tune', 'stillimage',
                     '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-shortest', '-movflags', '+faststart', out], check=True)
     shutil.rmtree(tmp)
-    return sum(s for _, s in segs)
+    return sum(s for _, s in segs), chapters
+
+def thumbnail(ep, path):
+    img = background().resize((1280, 720)); d = ImageDraw.Draw(img, 'RGBA')
+    n = len(ep['questions'])
+    d.text((640, 70), ep.get('sport', '').upper() + ' TRIVIA NIGHT', font=ANTON(96), fill=T['accent'], anchor='ma')
+    d.text((640, 200), f'{n} QUESTIONS', font=ANTON(210), fill=T['text'], anchor='ma')
+    rrect(d, (240, 500, 1040, 610), T['accent'], None, 0, 30)
+    d.text((640, 555), 'HOW MANY CAN YOU GET?', font=ANTON(64), fill=T['badge_txt'] if lum(T['accent']) < 140 else shade(T['bot'], 0.6), anchor='mm')
+    d.text((640, 660), 'BOX SCORE TRIVIA', font=ANTON(40), fill=T['dim'], anchor='mm')
+    img.convert('RGB').save(path, quality=92)
+
+def ts(sec):
+    sec = int(sec); return f'{sec // 3600}:{sec % 3600 // 60:02d}:{sec % 60:02d}' if sec >= 3600 else f'{sec // 60}:{sec % 60:02d}'
+
+def description(ep, chapters, minutes):
+    n = len(ep['questions'])
+    lines = [ep.get('intro', ''), '',
+             'Play free daily sports trivia games: https://boxscoretrivia.com', '',
+             'Chapters:'] + [f'{ts(t)} {label}' for t, label in chapters] + ['',
+             'How many did you get? Tell me your score and your team in the comments.', '',
+             f"#{ep.get('sport', 'Sports').replace(' ', '')}Trivia #SportsTrivia #TriviaNight"]
+    return '\n'.join(lines)
 
 if __name__ == '__main__':
-    ep = json.load(open(sys.argv[1]))
+    ep = json.load(open(sys.argv[1])); out = sys.argv[2]
     set_theme(ep.get('theme', 'mix'))
-    dur = build(ep, sys.argv[2])
-    print(f'rendered {sys.argv[2]} ({dur / 60:.1f} min)')
+    if out.endswith('.mp4'):
+        dur, _ = build(ep, out); print(f'rendered {out} ({dur / 60:.1f} min)'); sys.exit()
+    os.makedirs(out, exist_ok=True)
+    dur, chapters = build(ep, os.path.join(out, 'video.mp4'))
+    thumbnail(ep, os.path.join(out, 'thumb.jpg'))
+    meta = dict(title=ep.get('youtube_title', ep['title'])[:100], description=description(ep, chapters, dur / 60),
+                sport=ep.get('sport_label', ep.get('sport', 'Mix')), minutes=round(dur / 60, 1), publish_at=ep.get('publish_at', ''),
+                tags=ep.get('tags', f"{ep.get('sport', 'sports')} trivia,sports trivia,trivia night,sports quiz"),
+                questions=json.dumps([{'q': q['q'], 'answer': q['answer']} for q in ep['questions']]))
+    json.dump(meta, open(os.path.join(out, 'meta.json'), 'w'), indent=1)
+    print(f'rendered {out} ({dur / 60:.1f} min)')

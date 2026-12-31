@@ -1,0 +1,452 @@
+{
+ "theme": "mlb",
+ "sport": "Baseball",
+ "title": "Baseball Trivia Night",
+ "subtitle": "40 Classic Questions for Real Fans",
+ "youtube_title": "Baseball Trivia Night: 40 Classic Questions",
+ "intro": "Only real baseball fans get all 40 of these. From the Big Train to the Big Red Machine, this one's for the old-school crowd. Grab a pen, keep score, and let's play ball.",
+ "questions": [
+  {
+   "q": "Which slugger was nicknamed Mr. October?",
+   "choices": [
+    "Babe Ruth",
+    "David Ortiz",
+    "Reggie Jackson",
+    "Mickey Mantle"
+   ],
+   "answer": "Reggie Jackson",
+   "reveal": "He hit three home runs on three straight pitches in Game 6 of the 1977 World Series."
+  },
+  {
+   "q": "Whose number 4 became the first number retired in MLB, in 1939?",
+   "choices": [
+    "Babe Ruth",
+    "Jimmie Foxx",
+    "Lou Gehrig",
+    "Mel Ott"
+   ],
+   "answer": "Lou Gehrig",
+   "reveal": "The Yankees retired it the year he gave his Luckiest Man speech."
+  },
+  {
+   "q": "Who was the last pitcher to win 30 games in a season?",
+   "choices": [
+    "Bob Gibson",
+    "Ron Guidry",
+    "Steve Carlton",
+    "Denny McLain"
+   ],
+   "answer": "Denny McLain",
+   "reveal": "McLain went 31 and 6 for Detroit in 1968."
+  },
+  {
+   "q": "Which team was called the Miracle team when it won the 1969 World Series?",
+   "choices": [
+    "New York Mets",
+    "Baltimore Orioles",
+    "Chicago Cubs",
+    "Atlanta Braves"
+   ],
+   "answer": "New York Mets",
+   "reveal": "The Mets beat the heavily favored Orioles in five games."
+  },
+  {
+   "q": "The American League added the designated hitter in 1973. When did the National League adopt it for good?",
+   "choices": [
+    "1997",
+    "2010",
+    "2020",
+    "2022"
+   ],
+   "answer": "2022",
+   "reveal": "The NL tried it in the shortened 2020 season and made it permanent in 2022."
+  },
+  {
+   "q": "In 1959, Harvey Haddix threw how many perfect innings and still lost?",
+   "choices": [
+    "9",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer": "12",
+   "reveal": "He lost it in the 13th."
+  },
+  {
+   "q": "In baseball, what is the Mendoza Line?",
+   "choices": [
+    "A 3.00 ERA",
+    "A .200 batting average",
+    "20 home runs",
+    "A .300 batting average"
+   ],
+   "answer": "A .200 batting average",
+   "reveal": "It's named after shortstop Mario Mendoza, who hovered around .200."
+  },
+  {
+   "q": "Which Dodger hit a walk-off home run on two bad legs in Game 1 of the 1988 World Series?",
+   "choices": [
+    "Orel Hershiser",
+    "Mike Scioscia",
+    "Steve Sax",
+    "Kirk Gibson"
+   ],
+   "answer": "Kirk Gibson",
+   "reveal": "He hit it off Dennis Eckersley, and it was his only at-bat of the Series."
+  },
+  {
+   "q": "Which team was nicknamed The Gashouse Gang in the 1930s?",
+   "choices": [
+    "St. Louis Cardinals",
+    "Detroit Tigers",
+    "Brooklyn Dodgers",
+    "New York Giants"
+   ],
+   "answer": "St. Louis Cardinals",
+   "reveal": "Dizzy Dean led that scrappy bunch to the 1934 title."
+  },
+  {
+   "q": "Which pitcher posted a 1.12 ERA in 1968?",
+   "choices": [
+    "Denny McLain",
+    "Bob Gibson",
+    "Juan Marichal",
+    "Sandy Koufax"
+   ],
+   "answer": "Bob Gibson",
+   "reveal": "That season is a big reason MLB lowered the mound in 1969."
+  },
+  {
+   "q": "Before becoming the Minnesota Twins in 1961, the team was the Senators of which city?",
+   "choices": [
+    "Kansas City",
+    "Philadelphia",
+    "St. Louis",
+    "Washington"
+   ],
+   "answer": "Washington",
+   "reveal": "Washington got a new Senators team the same year."
+  },
+  {
+   "q": "Who broke Babe Ruth's single-season home run record in 1961?",
+   "choices": [
+    "Hank Aaron",
+    "Roger Maris",
+    "Harmon Killebrew",
+    "Mickey Mantle"
+   ],
+   "answer": "Roger Maris",
+   "reveal": "Maris hit 61. Mark McGwire hit 70 in 1998, and Barry Bonds holds the record now with 73."
+  },
+  {
+   "q": "Which Pirates star died in a 1972 plane crash while delivering aid to Nicaragua?",
+   "choices": [
+    "Bill Mazeroski",
+    "Roberto Clemente",
+    "Willie Stargell",
+    "Manny Sanguillen"
+   ],
+   "answer": "Roberto Clemente",
+   "reveal": "He had collected his 3,000th hit that September."
+  },
+  {
+   "q": "Who was the first designated hitter to bat in an MLB game, in 1973?",
+   "choices": [
+    "Frank Robinson",
+    "Orlando Cepeda",
+    "Tony Oliva",
+    "Ron Blomberg"
+   ],
+   "answer": "Ron Blomberg",
+   "reveal": "Blomberg walked with the bases loaded."
+  },
+  {
+   "q": "Who was the first player to hit 500 career home runs?",
+   "choices": [
+    "Babe Ruth",
+    "Jimmie Foxx",
+    "Ted Williams",
+    "Mel Ott"
+   ],
+   "answer": "Babe Ruth",
+   "reveal": "Ruth got there in 1929. Twenty-eight players have reached 500 now."
+  },
+  {
+   "q": "Which ballpark was called The House That Ruth Built?",
+   "choices": [
+    "Yankee Stadium",
+    "Fenway Park",
+    "Polo Grounds",
+    "Ebbets Field"
+   ],
+   "answer": "Yankee Stadium",
+   "reveal": "The original opened in 1923, and Ruth homered in the first game."
+  },
+  {
+   "q": "In 1988, Orel Hershiser broke Don Drysdale's scoreless innings record. How many did he reach?",
+   "choices": [
+    "56",
+    "58",
+    "59",
+    "62"
+   ],
+   "answer": "59",
+   "reveal": "Drysdale had 58. Hershiser's 59 is still the record."
+  },
+  {
+   "q": "How many teams are in Major League Baseball?",
+   "choices": [
+    "24",
+    "28",
+    "30",
+    "32"
+   ],
+   "answer": "30",
+   "reveal": "Fifteen in the American League and fifteen in the National League."
+  },
+  {
+   "q": "Who was the first player voted into the Hall of Fame unanimously?",
+   "choices": [
+    "Tom Seaver",
+    "Ken Griffey Jr.",
+    "Derek Jeter",
+    "Mariano Rivera"
+   ],
+   "answer": "Mariano Rivera",
+   "reveal": "He's still the only one. Derek Jeter and Ichiro Suzuki each fell one vote short."
+  },
+  {
+   "q": "Which team was at the center of the 1919 Black Sox scandal?",
+   "choices": [
+    "Chicago White Sox",
+    "Cincinnati Reds",
+    "Chicago Cubs",
+    "St. Louis Browns"
+   ],
+   "answer": "Chicago White Sox",
+   "reveal": "Eight players were banned for life for throwing the World Series."
+  },
+  {
+   "q": "How far is the pitching rubber from home plate?",
+   "choices": [
+    "66 feet",
+    "60 feet, 6 inches",
+    "55 feet",
+    "62 feet"
+   ],
+   "answer": "60 feet, 6 inches",
+   "reveal": "It's been that distance since 1893."
+  },
+  {
+   "q": "Which team won the 2025 World Series?",
+   "choices": [
+    "Toronto Blue Jays",
+    "Seattle Mariners",
+    "Los Angeles Dodgers",
+    "New York Yankees"
+   ],
+   "answer": "Los Angeles Dodgers",
+   "reveal": "They beat Toronto in seven games for back-to-back titles."
+  },
+  {
+   "q": "Ernie Banks was known by what nickname?",
+   "choices": [
+    "Mr. Baseball",
+    "The Hammer",
+    "Mr. Cub",
+    "Mr. Chicago"
+   ],
+   "answer": "Mr. Cub",
+   "reveal": "His famous line: let's play two."
+  },
+  {
+   "q": "How old was Satchel Paige when he pitched his last MLB game, in 1965?",
+   "choices": [
+    "49",
+    "53",
+    "56",
+    "59"
+   ],
+   "answer": "59",
+   "reveal": "He threw three scoreless innings for the Kansas City A's."
+  },
+  {
+   "q": "Casey Stengel's Yankees won how many World Series in a row from 1949 to 1953?",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "5",
+   "reveal": "It's still the longest title streak in baseball history."
+  },
+  {
+   "q": "Which Dodgers lefty retired at 30 because of an arthritic elbow in 1966?",
+   "choices": [
+    "Johnny Podres",
+    "Don Drysdale",
+    "Fernando Valenzuela",
+    "Sandy Koufax"
+   ],
+   "answer": "Sandy Koufax",
+   "reveal": "He won 27 games in his final season."
+  },
+  {
+   "q": "Which pitcher was nicknamed The Big Train?",
+   "choices": [
+    "Walter Johnson",
+    "Cy Young",
+    "Christy Mathewson",
+    "Lefty Grove"
+   ],
+   "answer": "Walter Johnson",
+   "reveal": "Johnson threw 110 shutouts, still the career record."
+  },
+  {
+   "q": "How many games did Joe DiMaggio's 1941 hitting streak last?",
+   "choices": [
+    "44",
+    "51",
+    "56",
+    "61"
+   ],
+   "answer": "56",
+   "reveal": "It's still the record. Pete Rose's 44 in 1978 is the closest anyone has come since."
+  },
+  {
+   "q": "Which Hall of Famer was nicknamed The Georgia Peach?",
+   "choices": [
+    "Ty Cobb",
+    "Tris Speaker",
+    "Shoeless Joe Jackson",
+    "Honus Wagner"
+   ],
+   "answer": "Ty Cobb",
+   "reveal": "His .366 career batting average is still the best ever."
+  },
+  {
+   "q": "How far apart are the bases?",
+   "choices": [
+    "60 feet",
+    "80 feet",
+    "90 feet",
+    "100 feet"
+   ],
+   "answer": "90 feet",
+   "reveal": "It's been 90 feet since the 1800s."
+  },
+  {
+   "q": "Which team's 1979 champions adopted We Are Family as their theme song?",
+   "choices": [
+    "Kansas City Royals",
+    "Philadelphia Phillies",
+    "Pittsburgh Pirates",
+    "Baltimore Orioles"
+   ],
+   "answer": "Pittsburgh Pirates",
+   "reveal": "Willie Stargell, known as Pops, led that team."
+  },
+  {
+   "q": "Who managed the Yankees to four titles in five years from 1996 to 2000?",
+   "choices": [
+    "Joe Girardi",
+    "Buck Showalter",
+    "Joe Torre",
+    "Billy Martin"
+   ],
+   "answer": "Joe Torre",
+   "reveal": "Torre won in 1996, 1998, 1999 and 2000."
+  },
+  {
+   "q": "Whose ground ball went through Bill Buckner's legs in the 1986 World Series?",
+   "choices": [
+    "Mookie Wilson",
+    "Gary Carter",
+    "Darryl Strawberry",
+    "Ray Knight"
+   ],
+   "answer": "Mookie Wilson",
+   "reveal": "The Mets won Game 6 on that play, then took Game 7."
+  },
+  {
+   "q": "Who became MLB's first Black manager in 1975?",
+   "choices": [
+    "Ernie Banks",
+    "Larry Doby",
+    "Elston Howard",
+    "Frank Robinson"
+   ],
+   "answer": "Frank Robinson",
+   "reveal": "He was a player-manager for Cleveland, and he homered in his first game."
+  },
+  {
+   "q": "In baseball, what does RBI stand for?",
+   "choices": [
+    "Runs batted in",
+    "Runs before innings",
+    "Runners batted in",
+    "Rally base index"
+   ],
+   "answer": "Runs batted in",
+   "reveal": "Hank Aaron holds the career record with 2,297."
+  },
+  {
+   "q": "Which Giants center fielder made The Catch in the 1954 World Series?",
+   "choices": [
+    "Monte Irvin",
+    "Willie Mays",
+    "Mickey Mantle",
+    "Duke Snider"
+   ],
+   "answer": "Willie Mays",
+   "reveal": "He ran down Vic Wertz's drive with his back to home plate at the Polo Grounds."
+  },
+  {
+   "q": "Which team was known as The Big Red Machine?",
+   "choices": [
+    "Cincinnati Reds",
+    "St. Louis Cardinals",
+    "Philadelphia Phillies",
+    "Boston Red Sox"
+   ],
+   "answer": "Cincinnati Reds",
+   "reveal": "With Johnny Bench, Joe Morgan and Pete Rose, they won the World Series in 1975 and 1976."
+  },
+  {
+   "q": "In a 1931 exhibition, which 17-year-old pitcher struck out Babe Ruth and Lou Gehrig back to back?",
+   "choices": [
+    "Jackie Mitchell",
+    "Lefty Grove",
+    "Satchel Paige",
+    "Dizzy Dean"
+   ],
+   "answer": "Jackie Mitchell",
+   "reveal": "She was a teenage girl pitching for the Chattanooga Lookouts."
+  },
+  {
+   "q": "Which Yankees catcher said, 'It ain't over till it's over'?",
+   "choices": [
+    "Bill Dickey",
+    "Elston Howard",
+    "Thurman Munson",
+    "Yogi Berra"
+   ],
+   "answer": "Yogi Berra",
+   "reveal": "Yogi also won a record 10 World Series rings as a player."
+  },
+  {
+   "q": "Who waved his home run fair in Game 6 of the 1975 World Series?",
+   "choices": [
+    "Fred Lynn",
+    "Jim Rice",
+    "Johnny Bench",
+    "Carlton Fisk"
+   ],
+   "answer": "Carlton Fisk",
+   "reveal": "His 12th-inning homer off the foul pole forced a Game 7."
+  }
+ ],
+ "publish_at": "2027-01-05T20:07:00-05:00",
+ "sport_label": "MLB"
+}

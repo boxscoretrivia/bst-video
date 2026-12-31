@@ -1,0 +1,452 @@
+{
+ "theme": "nfl",
+ "sport": "NFL",
+ "title": "NFL Trivia Night",
+ "subtitle": "40 Questions for Real Football Fans",
+ "youtube_title": "NFL Trivia Night: 40 Questions Most Fans Miss",
+ "intro": "Only real football fans get all 40 of these. We're going back to the Ice Bowl, the Super Bowl Shuffle, and the Holy Roller. Grab a pen, keep score, and let's kick it off.",
+ "questions": [
+  {
+   "q": "Dan Marino was the first quarterback to throw for 5,000 yards in a season. Who holds the record now?",
+   "choices": [
+    "Peyton Manning",
+    "Tom Brady",
+    "Patrick Mahomes",
+    "Drew Brees"
+   ],
+   "answer": "Peyton Manning",
+   "reveal": "Manning threw for 5,477 yards in 2013. Brees fell one yard short of that two years earlier."
+  },
+  {
+   "q": "The Purple People Eaters were which team's defense?",
+   "choices": [
+    "Baltimore Ravens",
+    "Los Angeles Rams",
+    "Minnesota Vikings",
+    "Kansas City Chiefs"
+   ],
+   "answer": "Minnesota Vikings",
+   "reveal": "Alan Page and Carl Eller led that Vikings front."
+  },
+  {
+   "q": "Which Cowboys receiver was an Olympic gold medalist in the 100 meters?",
+   "choices": [
+    "Bob Hayes",
+    "Lynn Swann",
+    "Paul Warfield",
+    "Drew Pearson"
+   ],
+   "answer": "Bob Hayes",
+   "reveal": "Bullet Bob won gold in Tokyo in 1964, then changed how defenses covered receivers."
+  },
+  {
+   "q": "In 1968's Heidi Game, TV viewers missed what?",
+   "choices": [
+    "A Jets comeback",
+    "A Raiders comeback",
+    "A record field goal",
+    "A bench-clearing brawl"
+   ],
+   "answer": "A Raiders comeback",
+   "reveal": "NBC cut to the movie Heidi, and the Raiders scored twice in the last minute to win."
+  },
+  {
+   "q": "Which team's fans wave the Terrible Towel?",
+   "choices": [
+    "Green Bay Packers",
+    "Pittsburgh Steelers",
+    "Buffalo Bills",
+    "Cleveland Browns"
+   ],
+   "answer": "Pittsburgh Steelers",
+   "reveal": "Broadcaster Myron Cope came up with it in 1975."
+  },
+  {
+   "q": "Which Browns running back fumbled near the goal line in the January 1988 AFC title game in Denver?",
+   "choices": [
+    "Kevin Mack",
+    "Greg Pruitt",
+    "Earnest Byner",
+    "Leroy Kelly"
+   ],
+   "answer": "Earnest Byner",
+   "reveal": "Fans just call it The Fumble. The Broncos went to the Super Bowl again."
+  },
+  {
+   "q": "The Fearsome Foursome defensive line played for which team?",
+   "choices": [
+    "Chicago Bears",
+    "Kansas City Chiefs",
+    "Minnesota Vikings",
+    "Los Angeles Rams"
+   ],
+   "answer": "Los Angeles Rams",
+   "reveal": "Deacon Jones and Merlin Olsen anchored that Rams line in the '60s."
+  },
+  {
+   "q": "John Elway's famous 98-yard drive in the January 1987 AFC title game came against which team?",
+   "choices": [
+    "Kansas City Chiefs",
+    "Cleveland Browns",
+    "Oakland Raiders",
+    "Pittsburgh Steelers"
+   ],
+   "answer": "Cleveland Browns",
+   "reveal": "They just call it The Drive. Denver won in overtime."
+  },
+  {
+   "q": "Who was the first player ever taken in the NFL Draft, in 1936?",
+   "choices": [
+    "Sammy Baugh",
+    "Sid Luckman",
+    "Don Hutson",
+    "Jay Berwanger"
+   ],
+   "answer": "Jay Berwanger",
+   "reveal": "He never played a down in the NFL."
+  },
+  {
+   "q": "Which quarterback ran the Air Coryell offense in San Diego?",
+   "choices": [
+    "Archie Manning",
+    "Ken Anderson",
+    "Dan Fouts",
+    "Jim Plunkett"
+   ],
+   "answer": "Dan Fouts",
+   "reveal": "Fouts led the league in passing yards four straight years."
+  },
+  {
+   "q": "Which Hall of Famer was nicknamed The Minister of Defense?",
+   "choices": [
+    "Reggie White",
+    "Deacon Jones",
+    "Lawrence Taylor",
+    "Bruce Smith"
+   ],
+   "answer": "Reggie White",
+   "reveal": "He was an ordained minister and retired with the career sack record at the time."
+  },
+  {
+   "q": "Gale Sayers was known by what nickname?",
+   "choices": [
+    "The Galloping Ghost",
+    "The Juice",
+    "The Kansas Comet",
+    "The Bus"
+   ],
+   "answer": "The Kansas Comet",
+   "reveal": "Sayers scored six touchdowns in one game as a rookie in 1965."
+  },
+  {
+   "q": "Monday Night Football debuted on ABC in what year?",
+   "choices": [
+    "1966",
+    "1970",
+    "1974",
+    "1978"
+   ],
+   "answer": "1970",
+   "reveal": "Howard Cosell, Keith Jackson and Don Meredith were in the first booth."
+  },
+  {
+   "q": "Lambeau Field is named after which Packers founder?",
+   "choices": [
+    "Johnny Blood",
+    "Curly Lambeau",
+    "Vince Lombardi",
+    "Don Hutson"
+   ],
+   "answer": "Curly Lambeau",
+   "reveal": "Curly Lambeau founded the team in 1919 and coached it for 31 seasons."
+  },
+  {
+   "q": "What was the name of the 1985 Chicago Bears' hit rap video?",
+   "choices": [
+    "The Monsters Mash",
+    "The Windy City Rap",
+    "The Super Bowl Shuffle",
+    "The Chicago Stomp"
+   ],
+   "answer": "The Super Bowl Shuffle",
+   "reveal": "They recorded it before the season was even over, then went out and won the Super Bowl."
+  },
+  {
+   "q": "Whose name is on the Super Bowl trophy?",
+   "choices": [
+    "Don Shula",
+    "Vince Lombardi",
+    "Tom Landry",
+    "Paul Brown"
+   ],
+   "answer": "Vince Lombardi",
+   "reveal": "The trophy was named for Lombardi after he died in 1970."
+  },
+  {
+   "q": "What color is a penalty flag in the NFL?",
+   "choices": [
+    "White",
+    "Red",
+    "Orange",
+    "Yellow"
+   ],
+   "answer": "Yellow",
+   "reveal": "Flags were white until the NFL switched to yellow in 1965."
+  },
+  {
+   "q": "In 1952, Night Train Lane set the single-season interceptions record. How many did he have?",
+   "choices": [
+    "11",
+    "12",
+    "14",
+    "16"
+   ],
+   "answer": "14",
+   "reveal": "He did it as a rookie in a 12-game season, and nobody has topped it since."
+  },
+  {
+   "q": "Which team won Super Bowl 60 in February 2026?",
+   "choices": [
+    "New England Patriots",
+    "Seattle Seahawks",
+    "Buffalo Bills",
+    "Philadelphia Eagles"
+   ],
+   "answer": "Seattle Seahawks",
+   "reveal": "Running back Kenneth Walker III was named the game's MVP."
+  },
+  {
+   "q": "In 1973, who became the first running back to rush for 2,000 yards in a season?",
+   "choices": [
+    "O.J. Simpson",
+    "Walter Payton",
+    "Earl Campbell",
+    "Jim Brown"
+   ],
+   "answer": "O.J. Simpson",
+   "reveal": "He ran for 2,003. Eric Dickerson's 2,105 in 1984 is still the single-season record."
+  },
+  {
+   "q": "Which franchise is the oldest in pro football, dating back to 1898 in Chicago?",
+   "choices": [
+    "Lions",
+    "Packers",
+    "Bears",
+    "Cardinals"
+   ],
+   "answer": "Cardinals",
+   "reveal": "They started as the Morgan Athletic Club in Chicago."
+  },
+  {
+   "q": "Who was the first Black head coach to win a Super Bowl?",
+   "choices": [
+    "Lovie Smith",
+    "Art Shell",
+    "Tony Dungy",
+    "Mike Tomlin"
+   ],
+   "answer": "Tony Dungy",
+   "reveal": "Dungy's Colts beat Lovie Smith's Bears, the first Super Bowl with two Black head coaches."
+  },
+  {
+   "q": "Who coached the Dallas Cowboys for their first 29 seasons?",
+   "choices": [
+    "Jimmy Johnson",
+    "Hank Stram",
+    "Tom Landry",
+    "Bud Grant"
+   ],
+   "answer": "Tom Landry",
+   "reveal": "Landry roamed the sideline in his fedora from 1960 to 1988."
+  },
+  {
+   "q": "Which team lost the frozen 1967 Ice Bowl in Green Bay?",
+   "choices": [
+    "Baltimore Colts",
+    "Dallas Cowboys",
+    "Cleveland Browns",
+    "Los Angeles Rams"
+   ],
+   "answer": "Dallas Cowboys",
+   "reveal": "It was about 15 below at kickoff, and Bart Starr's late sneak won it."
+  },
+  {
+   "q": "Which defensive lineman starred in a famous Coca-Cola commercial with a young fan?",
+   "choices": [
+    "Deacon Jones",
+    "Reggie White",
+    "L.C. Greenwood",
+    "Mean Joe Greene"
+   ],
+   "answer": "Mean Joe Greene",
+   "reveal": "The kid handed him a Coke, and he tossed the kid his jersey."
+  },
+  {
+   "q": "Which Hall of Fame running back retired at 30 in 1966 to become an actor?",
+   "choices": [
+    "Barry Sanders",
+    "Jim Brown",
+    "Gale Sayers",
+    "Paul Hornung"
+   ],
+   "answer": "Jim Brown",
+   "reveal": "Brown led the league in rushing in eight of his nine seasons."
+  },
+  {
+   "q": "Which coach has the most wins in NFL history?",
+   "choices": [
+    "Don Shula",
+    "Andy Reid",
+    "Bill Belichick",
+    "George Halas"
+   ],
+   "answer": "Don Shula",
+   "reveal": "Shula won 347 games with the Colts and Dolphins. Bill Belichick finished second."
+  },
+  {
+   "q": "Johnny Unitas threw a touchdown pass in 47 straight games. Who finally broke that record?",
+   "choices": [
+    "Peyton Manning",
+    "Tom Brady",
+    "Dan Marino",
+    "Drew Brees"
+   ],
+   "answer": "Drew Brees",
+   "reveal": "Unitas set it in 1960. Brees broke it in 2012 and pushed it to 54."
+  },
+  {
+   "q": "Which Raiders owner made 'Just win, baby' famous?",
+   "choices": [
+    "Lamar Hunt",
+    "Al Davis",
+    "Art Modell",
+    "John Madden"
+   ],
+   "answer": "Al Davis",
+   "reveal": "Davis ran the Raiders for nearly 50 years."
+  },
+  {
+   "q": "How many Super Bowls did Joe Montana win with the 49ers?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "4",
+   "reveal": "He went 4 and 0 in Super Bowls without throwing a single interception."
+  },
+  {
+   "q": "Who was nicknamed The Galloping Ghost?",
+   "choices": [
+    "Red Grange",
+    "Jim Thorpe",
+    "Ernie Nevers",
+    "Bronko Nagurski"
+   ],
+   "answer": "Red Grange",
+   "reveal": "Grange's 1925 barnstorming tour with the Bears put pro football on the map."
+  },
+  {
+   "q": "Which head coach of the 1985 Bears was also a Hall of Fame tight end?",
+   "choices": [
+    "Mike Ditka",
+    "Kellen Winslow",
+    "John Mackey",
+    "Buddy Ryan"
+   ],
+   "answer": "Mike Ditka",
+   "reveal": "Ditka won a title as a player in 1963 and as a coach in Super Bowl 20."
+  },
+  {
+   "q": "George Blanda played pro football until what age?",
+   "choices": [
+    "42",
+    "45",
+    "48",
+    "51"
+   ],
+   "answer": "48",
+   "reveal": "He played 26 seasons as a quarterback and kicker."
+  },
+  {
+   "q": "Which running back was nicknamed The Bus?",
+   "choices": [
+    "Larry Csonka",
+    "Jerome Bettis",
+    "John Riggins",
+    "Earl Campbell"
+   ],
+   "answer": "Jerome Bettis",
+   "reveal": "Bettis finished his career with a Super Bowl win in his hometown of Detroit."
+  },
+  {
+   "q": "Before Brett Favre passed him in 2007, who held the record for career touchdown passes?",
+   "choices": [
+    "John Elway",
+    "Dan Marino",
+    "Johnny Unitas",
+    "Fran Tarkenton"
+   ],
+   "answer": "Dan Marino",
+   "reveal": "Marino had 420. Tom Brady holds the record now with 649."
+  },
+  {
+   "q": "How many Super Bowls have the Minnesota Vikings won?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "0",
+   "reveal": "They're 0 and 4 in Super Bowls, all four in the 1970s."
+  },
+  {
+   "q": "In 1982's Snowplow Game, a plow cleared a spot for which team's kicker?",
+   "choices": [
+    "New York Jets",
+    "New England Patriots",
+    "Buffalo Bills",
+    "Miami Dolphins"
+   ],
+   "answer": "New England Patriots",
+   "reveal": "The Patriots won 3 to nothing, and the Dolphins were furious."
+  },
+  {
+   "q": "In 1978's Holy Roller play, who fell on the ball in the end zone for the Raiders?",
+   "choices": [
+    "Pete Banaszak",
+    "Fred Biletnikoff",
+    "Dave Casper",
+    "Cliff Branch"
+   ],
+   "answer": "Dave Casper",
+   "reveal": "The ball got pushed forward twice before Casper landed on it, and the NFL changed the fumble rules the next year."
+  },
+  {
+   "q": "Which Dolphins kicker's botched pass attempt became a Super Bowl 7 blooper?",
+   "choices": [
+    "George Blanda",
+    "Jan Stenerud",
+    "Mark Moseley",
+    "Garo Yepremian"
+   ],
+   "answer": "Garo Yepremian",
+   "reveal": "Washington ran it back for a touchdown, but Miami held on to finish 17 and 0."
+  },
+  {
+   "q": "When does the NFL's two-minute warning stop the clock?",
+   "choices": [
+    "Before each half ends",
+    "After every score",
+    "Only in the 4th quarter",
+    "At every change of possession"
+   ],
+   "answer": "Before each half ends",
+   "reveal": "It hits at two minutes left in both the second and fourth quarters."
+  }
+ ],
+ "publish_at": "2027-01-04T20:07:00-05:00",
+ "sport_label": "NFL"
+}
