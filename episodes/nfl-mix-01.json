@@ -1,0 +1,454 @@
+{
+ "theme": "nfl",
+ "era": "mix",
+ "sport": "NFL",
+ "sport_label": "NFL",
+ "title": "NFL Trivia Night",
+ "subtitle": "Old School to Today",
+ "youtube_title": "NFL Trivia: Old School to Today",
+ "thumb_tag": "OLD SCHOOL TO TODAY",
+ "intro": "From the Hogs and the Orange Crush to the Philly Special and Saquon's 2,000-yard season, this one covers every era of the NFL. Forty questions, old school to today. Keep score and let's go.",
+ "publish_at": "2027-01-03T11:07:00-05:00",
+ "questions": [
+  {
+   "q": "In 2007, which quarterback became the first to throw 50 touchdown passes in a season?",
+   "choices": [
+    "Tom Brady",
+    "Brett Favre",
+    "Drew Brees",
+    "Peyton Manning"
+   ],
+   "answer": "Tom Brady",
+   "reveal": "Brady threw 50 that year. Peyton Manning holds the record now with 55 in 2013."
+  },
+  {
+   "q": "Ronnie Lott chose to have part of what amputated rather than miss games?",
+   "choices": [
+    "His ring finger",
+    "His pinky finger",
+    "A toe",
+    "His thumb"
+   ],
+   "answer": "His pinky finger",
+   "reveal": "He had the tip of his left pinky removed so he could keep playing."
+  },
+  {
+   "q": "What was the Dallas Cowboys' 1970s defense called?",
+   "choices": [
+    "Steel Curtain",
+    "Doomsday Defense",
+    "No-Name Defense",
+    "Orange Crush"
+   ],
+   "answer": "Doomsday Defense",
+   "reveal": "Bob Lilly and Randy White were part of that Doomsday crew."
+  },
+  {
+   "q": "In 2007, Adrian Peterson set the single-game rushing record with 296 yards. Whose record did he break by one yard?",
+   "choices": [
+    "Walter Payton",
+    "Corey Dillon",
+    "Jamal Lewis",
+    "Barry Sanders"
+   ],
+   "answer": "Jamal Lewis",
+   "reveal": "Lewis ran for 295 in 2003. Peterson did it as a rookie."
+  },
+  {
+   "q": "Which Giants linebacker was named NFL MVP in 1986?",
+   "choices": [
+    "Mike Singletary",
+    "Carl Banks",
+    "Lawrence Taylor",
+    "Harry Carson"
+   ],
+   "answer": "Lawrence Taylor",
+   "reveal": "He's one of only two defensive players ever to win league MVP."
+  },
+  {
+   "q": "How long is the NFL play clock after a normal play ends?",
+   "choices": [
+    "25 seconds",
+    "30 seconds",
+    "40 seconds",
+    "45 seconds"
+   ],
+   "answer": "40 seconds",
+   "reveal": "After certain stoppages, it starts at 25 instead."
+  },
+  {
+   "q": "Before they became the Titans in 1999, the former Houston team briefly played under what name in Tennessee?",
+   "choices": [
+    "Tennessee Gamblers",
+    "Nashville Oilers",
+    "Memphis Showboats",
+    "Tennessee Oilers"
+   ],
+   "answer": "Tennessee Oilers",
+   "reveal": "They kept the Oilers name for two seasons after leaving Houston."
+  },
+  {
+   "q": "Who caught the Philly Special touchdown pass in Super Bowl 52?",
+   "choices": [
+    "Trey Burton",
+    "Zach Ertz",
+    "Nick Foles",
+    "Corey Clement"
+   ],
+   "answer": "Nick Foles",
+   "reveal": "Tight end Trey Burton threw it to his quarterback."
+  },
+  {
+   "q": "Which Oilers running back, known as the Tyler Rose, ran for 1,934 yards in 1980?",
+   "choices": [
+    "Earl Campbell",
+    "Ottis Anderson",
+    "Tony Dorsett",
+    "Billy Sims"
+   ],
+   "answer": "Earl Campbell",
+   "reveal": "Campbell won three straight rushing titles to start his career."
+  },
+  {
+   "q": "Which Raiders safety was nicknamed The Assassin?",
+   "choices": [
+    "Jack Tatum",
+    "Ronnie Lott",
+    "Lester Hayes",
+    "Mel Blount"
+   ],
+   "answer": "Jack Tatum",
+   "reveal": "Tatum was one of the hardest hitters the game has ever seen."
+  },
+  {
+   "q": "Which team's offensive line was nicknamed The Hogs?",
+   "choices": [
+    "Miami Dolphins",
+    "Los Angeles Raiders",
+    "Buffalo Bills",
+    "Washington"
+   ],
+   "answer": "Washington",
+   "reveal": "The Hogs paved the way for three Super Bowl titles."
+  },
+  {
+   "q": "Which scrambling quarterback retired in 1978 holding the career passing yards record?",
+   "choices": [
+    "Y.A. Tittle",
+    "Fran Tarkenton",
+    "Johnny Unitas",
+    "Roger Staubach"
+   ],
+   "answer": "Fran Tarkenton",
+   "reveal": "Tarkenton finished with 47,003 yards. Tom Brady holds the career record now."
+  },
+  {
+   "q": "Which kicker made the game-winning field goal in two different Patriots Super Bowls?",
+   "choices": [
+    "Matt Bahr",
+    "Stephen Gostkowski",
+    "Jason Elam",
+    "Adam Vinatieri"
+   ],
+   "answer": "Adam Vinatieri",
+   "reveal": "He also retired as the NFL's all-time leading scorer."
+  },
+  {
+   "q": "Which Ravens linebacker was named MVP of Super Bowl 35?",
+   "choices": [
+    "Ed Reed",
+    "Peter Boulware",
+    "Terrell Suggs",
+    "Ray Lewis"
+   ],
+   "answer": "Ray Lewis",
+   "reveal": "That Ravens defense allowed just 165 points all season."
+  },
+  {
+   "q": "Which quarterback did the Dallas Cowboys take first overall in 1989?",
+   "choices": [
+    "Troy Aikman",
+    "Jeff George",
+    "Vinny Testaverde",
+    "Steve Walsh"
+   ],
+   "answer": "Troy Aikman",
+   "reveal": "Aikman went on to win three Super Bowls in Dallas."
+  },
+  {
+   "q": "Which head coach led the Chiefs to Super Bowl wins after the 2019, 2022 and 2023 seasons?",
+   "choices": [
+    "Bill Belichick",
+    "Sean McDermott",
+    "Mike Tomlin",
+    "Andy Reid"
+   ],
+   "answer": "Andy Reid",
+   "reveal": "Reid also took the Eagles to a Super Bowl years earlier."
+  },
+  {
+   "q": "Which team won Super Bowl 44 after opening the second half with a surprise onside kick?",
+   "choices": [
+    "New Orleans Saints",
+    "Pittsburgh Steelers",
+    "Indianapolis Colts",
+    "Arizona Cardinals"
+   ],
+   "answer": "New Orleans Saints",
+   "reveal": "It was the Saints' first Super Bowl title."
+  },
+  {
+   "q": "Which Steelers receiver was named MVP of Super Bowl 10?",
+   "choices": [
+    "John Stallworth",
+    "Rocky Bleier",
+    "Lynn Swann",
+    "Franco Harris"
+   ],
+   "answer": "Lynn Swann",
+   "reveal": "His leaping, juggling catches against Dallas are still on highlight reels."
+  },
+  {
+   "q": "Who was the first pure placekicker voted into the Pro Football Hall of Fame?",
+   "choices": [
+    "Morten Andersen",
+    "Lou Groza",
+    "Jan Stenerud",
+    "George Blanda"
+   ],
+   "answer": "Jan Stenerud",
+   "reveal": "Stenerud, a former ski jumper from Norway, got in in 1991."
+  },
+  {
+   "q": "The Chiefs traded up to draft Patrick Mahomes in 2017, using which team's pick?",
+   "choices": [
+    "Houston Texans",
+    "Buffalo Bills",
+    "Chicago Bears",
+    "Cleveland Browns"
+   ],
+   "answer": "Buffalo Bills",
+   "reveal": "Kansas City moved up to the 10th pick in a deal with Buffalo."
+  },
+  {
+   "q": "Who coached the Kansas City Chiefs to a win in Super Bowl 4?",
+   "choices": [
+    "Marv Levy",
+    "Weeb Ewbank",
+    "Lou Saban",
+    "Hank Stram"
+   ],
+   "answer": "Hank Stram",
+   "reveal": "Stram was miked up for that game, and his sideline chatter became famous."
+  },
+  {
+   "q": "Which Raiders head coach went on to become a famous broadcaster and video game name?",
+   "choices": [
+    "Tom Flores",
+    "Al Davis",
+    "John Madden",
+    "Bill Walsh"
+   ],
+   "answer": "John Madden",
+   "reveal": "Madden won Super Bowl 11 with the Raiders before heading to the booth."
+  },
+  {
+   "q": "Derrick Henry ran for more than 2,000 yards in 2020 for which team?",
+   "choices": [
+    "Tennessee Titans",
+    "Houston Texans",
+    "Baltimore Ravens",
+    "Dallas Cowboys"
+   ],
+   "answer": "Tennessee Titans",
+   "reveal": "Henry ran for 2,027 that year."
+  },
+  {
+   "q": "The Raiders moved to which city in 2020?",
+   "choices": [
+    "Las Vegas",
+    "San Diego",
+    "San Antonio",
+    "Los Angeles"
+   ],
+   "answer": "Las Vegas",
+   "reveal": "They play at Allegiant Stadium, just off the Strip."
+  },
+  {
+   "q": "The 2015 controversy known as Deflategate involved what?",
+   "choices": [
+    "Doctored game film",
+    "Stolen play sheets",
+    "Hidden radio signals",
+    "Underinflated footballs"
+   ],
+   "answer": "Underinflated footballs",
+   "reveal": "It started after the AFC title game in January 2015."
+  },
+  {
+   "q": "Who caught the Minneapolis Miracle touchdown in January 2018?",
+   "choices": [
+    "Kyle Rudolph",
+    "Adam Thielen",
+    "Stefon Diggs",
+    "Jarius Wright"
+   ],
+   "answer": "Stefon Diggs",
+   "reveal": "Diggs went 61 yards on the final play to beat the Saints."
+  },
+  {
+   "q": "Which commissioner ran the NFL from 1960 to 1989 and oversaw the start of the Super Bowl?",
+   "choices": [
+    "Roger Goodell",
+    "Bert Bell",
+    "Paul Tagliabue",
+    "Pete Rozelle"
+   ],
+   "answer": "Pete Rozelle",
+   "reveal": "Rozelle also helped create Monday Night Football."
+  },
+  {
+   "q": "Which Eagles running back rushed for more than 2,000 yards in the 2024 season?",
+   "choices": [
+    "D'Andre Swift",
+    "Miles Sanders",
+    "Jalen Hurts",
+    "Saquon Barkley"
+   ],
+   "answer": "Saquon Barkley",
+   "reveal": "Barkley ran for 2,005 yards in his first year in Philadelphia."
+  },
+  {
+   "q": "Phil Simms completed 22 of 25 passes to win Super Bowl 21 for which team?",
+   "choices": [
+    "Washington",
+    "New York Giants",
+    "Chicago Bears",
+    "Denver Broncos"
+   ],
+   "answer": "New York Giants",
+   "reveal": "He hit 88 percent of his passes that day."
+  },
+  {
+   "q": "Bill Belichick took over which college team for the 2025 season?",
+   "choices": [
+    "Michigan",
+    "North Carolina",
+    "Boston College",
+    "Florida"
+   ],
+   "answer": "North Carolina",
+   "reveal": "He took over the Tar Heels after his long run with the Patriots."
+  },
+  {
+   "q": "Which team's late-'70s defense was known as the Orange Crush?",
+   "choices": [
+    "Denver Broncos",
+    "Cincinnati Bengals",
+    "Miami Dolphins",
+    "Cleveland Browns"
+   ],
+   "answer": "Denver Broncos",
+   "reveal": "The Orange Crush carried Denver to Super Bowl 12."
+  },
+  {
+   "q": "Which 49ers coach is credited with creating the West Coast offense?",
+   "choices": [
+    "Mike Shanahan",
+    "Dick Vermeil",
+    "George Seifert",
+    "Bill Walsh"
+   ],
+   "answer": "Bill Walsh",
+   "reveal": "Walsh won three Super Bowls with Joe Montana running his system."
+  },
+  {
+   "q": "The Greatest Show on Turf won Super Bowl 34 for which team?",
+   "choices": [
+    "Tennessee Titans",
+    "Indianapolis Colts",
+    "St. Louis Rams",
+    "Kansas City Chiefs"
+   ],
+   "answer": "St. Louis Rams",
+   "reveal": "Kurt Warner went from stocking grocery shelves to Super Bowl MVP."
+  },
+  {
+   "q": "Which team became the first to win a Super Bowl in its own home stadium?",
+   "choices": [
+    "Miami Dolphins",
+    "Los Angeles Rams",
+    "Tampa Bay Buccaneers",
+    "Kansas City Chiefs"
+   ],
+   "answer": "Tampa Bay Buccaneers",
+   "reveal": "The Rams did it again the very next year at SoFi Stadium."
+  },
+  {
+   "q": "Who was the first Black starting quarterback to win a Super Bowl?",
+   "choices": [
+    "Doug Williams",
+    "Randall Cunningham",
+    "Warren Moon",
+    "James Harris"
+   ],
+   "answer": "Doug Williams",
+   "reveal": "Williams threw four touchdown passes in one quarter of Super Bowl 22."
+  },
+  {
+   "q": "Who was Pittsburgh's quarterback for its Super Bowl 40 and 43 wins?",
+   "choices": [
+    "Charlie Batch",
+    "Kordell Stewart",
+    "Ben Roethlisberger",
+    "Tommy Maddox"
+   ],
+   "answer": "Ben Roethlisberger",
+   "reveal": "Big Ben won his first title in just his second season."
+  },
+  {
+   "q": "Barry Sanders played his entire career for which team?",
+   "choices": [
+    "Minnesota Vikings",
+    "Detroit Lions",
+    "Green Bay Packers",
+    "Chicago Bears"
+   ],
+   "answer": "Detroit Lions",
+   "reveal": "He retired in 1999 at the height of his career, after a 2,000-yard season in 1997."
+  },
+  {
+   "q": "How many timeouts does each NFL team get per half?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3",
+   "reveal": "Unused first-half timeouts don't carry over."
+  },
+  {
+   "q": "Who was named MVP of Super Bowl 59, when the Eagles beat the Chiefs?",
+   "choices": [
+    "Jalen Hurts",
+    "A.J. Brown",
+    "Patrick Mahomes",
+    "Saquon Barkley"
+   ],
+   "answer": "Jalen Hurts",
+   "reveal": "The Eagles won 40 to 22."
+  },
+  {
+   "q": "Which quarterback ran the Buffalo Bills' K-Gun offense?",
+   "choices": [
+    "Joe Ferguson",
+    "Doug Flutie",
+    "Frank Reich",
+    "Jim Kelly"
+   ],
+   "answer": "Jim Kelly",
+   "reveal": "Kelly led Buffalo to four straight Super Bowls."
+  }
+ ]
+}

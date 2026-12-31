@@ -262,7 +262,9 @@ def build(ep, out):
 def thumbnail(ep, path):
     img = background().resize((1280, 720)); d = ImageDraw.Draw(img, 'RGBA')
     n = len(ep['questions'])
-    d.text((640, 70), ep.get('sport', '').upper() + ' TRIVIA NIGHT', font=ANTON(96), fill=T['accent'], anchor='ma')
+    kick = ep.get('sport', '').upper() + ' TRIVIA NIGHT'; ks = 96
+    while ks > 50 and d.textlength(kick, font=ANTON(ks)) > 1120: ks -= 4
+    d.text((640, 70 + (96 - ks) // 2), kick, font=ANTON(ks), fill=T['accent'], anchor='ma')
     d.text((640, 200), f'{n} QUESTIONS', font=ANTON(210), fill=T['text'], anchor='ma')
     import hashlib
     tags = {'classic': ['HOW MANY CAN YOU GET?', 'OLD SCHOOL EDITION', 'REAL FANS ONLY', 'THE GLORY YEARS'],
@@ -282,7 +284,7 @@ def description(ep, chapters, minutes):
              'Play free daily sports trivia games (Scoregories, Daily Darts, Crosscourt): https://boxscoretrivia.com', '',
              'Chapters:'] + [f'{ts(t)} {label}' for t, label in chapters] + ['',
              'How many did you get? Tell me your score and your team in the comments.', '',
-             f"#{ep.get('sport', 'Sports').replace(' ', '')}Trivia #SportsTrivia #TriviaNight"]
+             ep.get('hashtags') or f"#{''.join(ch for ch in ep.get('sport', 'Sports') if ch.isalnum())}Trivia #SportsTrivia #TriviaNight"]
     return '\n'.join(lines)
 
 if __name__ == '__main__':

@@ -1,0 +1,454 @@
+{
+ "theme": "mlb",
+ "era": "mix",
+ "sport": "Baseball",
+ "sport_label": "MLB",
+ "title": "Baseball Trivia Night",
+ "subtitle": "Old School to Today",
+ "youtube_title": "Baseball Trivia Night: Old School to Today",
+ "thumb_tag": "OLD SCHOOL TO TODAY",
+ "intro": "From Murderers' Row and the Whiz Kids to the Rally Monkey and Freddie Freeman's walk-off grand slam, this one spans a hundred years of baseball. Forty questions. Let's play ball.",
+ "publish_at": "2027-01-05T14:07:00-05:00",
+ "questions": [
+  {
+   "q": "Which Cubs second baseman was known as Ryno?",
+   "choices": [
+    "Mark Grace",
+    "Ryne Sandberg",
+    "Shawon Dunston",
+    "Glenn Beckert"
+   ],
+   "answer": "Ryne Sandberg",
+   "reveal": "He won the 1984 NL MVP."
+  },
+  {
+   "q": "Babe Ruth finished his career with which team?",
+   "choices": [
+    "Philadelphia A's",
+    "Boston Braves",
+    "Brooklyn Dodgers",
+    "Boston Red Sox"
+   ],
+   "answer": "Boston Braves",
+   "reveal": "He played his final games for the Braves in 1935."
+  },
+  {
+   "q": "In baseball, what is a Texas Leaguer?",
+   "choices": [
+    "A run scored on a wild pitch",
+    "A pitch thrown behind the batter",
+    "A bloop hit that drops in the shallow outfield",
+    "A ball hit over the fence on one hop"
+   ],
+   "answer": "A bloop hit that drops in the shallow outfield",
+   "reveal": "The name goes back to the old Texas League."
+  },
+  {
+   "q": "Who threw a no-hitter in his first career playoff start, in 2010?",
+   "choices": [
+    "Roy Halladay",
+    "Cliff Lee",
+    "Tim Lincecum",
+    "Cole Hamels"
+   ],
+   "answer": "Roy Halladay",
+   "reveal": "He had also thrown a perfect game earlier that season."
+  },
+  {
+   "q": "Which Padres legend won eight batting titles?",
+   "choices": [
+    "Tony Gwynn",
+    "Steve Garvey",
+    "Dave Winfield",
+    "Ozzie Smith"
+   ],
+   "answer": "Tony Gwynn",
+   "reveal": "He never hit below .309 in a full season."
+  },
+  {
+   "q": "In pitching stats, what does ERA stand for?",
+   "choices": [
+    "Extra run average",
+    "Expected runs allowed",
+    "Earned run average",
+    "Earned rate of attack"
+   ],
+   "answer": "Earned run average",
+   "reveal": "It's earned runs allowed per nine innings."
+  },
+  {
+   "q": "Which Giants third baseman was nicknamed Kung Fu Panda?",
+   "choices": [
+    "Matt Williams",
+    "Bill Mueller",
+    "Pablo Sandoval",
+    "Evan Longoria"
+   ],
+   "answer": "Pablo Sandoval",
+   "reveal": "He hit three homers in Game 1 of the 2012 World Series."
+  },
+  {
+   "q": "Which pitcher shared World Series MVP with Curt Schilling in 2001?",
+   "choices": [
+    "Randy Johnson",
+    "Brian Anderson",
+    "Byung-Hyun Kim",
+    "Miguel Batista"
+   ],
+   "answer": "Randy Johnson",
+   "reveal": "He won three games in that Series."
+  },
+  {
+   "q": "Which Giants catcher won three World Series between 2010 and 2014?",
+   "choices": [
+    "Hunter Pence",
+    "Bengie Molina",
+    "Pablo Sandoval",
+    "Buster Posey"
+   ],
+   "answer": "Buster Posey",
+   "reveal": "He also won the 2012 NL MVP."
+  },
+  {
+   "q": "Who was the first Black player in the American League?",
+   "choices": [
+    "Larry Doby",
+    "Satchel Paige",
+    "Minnie Minoso",
+    "Elston Howard"
+   ],
+   "answer": "Larry Doby",
+   "reveal": "He debuted with Cleveland in July 1947."
+  },
+  {
+   "q": "Who won both Rookie of the Year and MVP in 2001?",
+   "choices": [
+    "Albert Pujols",
+    "Alfonso Soriano",
+    "Barry Bonds",
+    "Ichiro Suzuki"
+   ],
+   "answer": "Ichiro Suzuki",
+   "reveal": "He hit .350 for a Mariners team that won 116 games."
+  },
+  {
+   "q": "Which Hall of Fame closer was nicknamed Goose?",
+   "choices": [
+    "Bruce Sutter",
+    "Rollie Fingers",
+    "Lee Smith",
+    "Rich Gossage"
+   ],
+   "answer": "Rich Gossage",
+   "reveal": "He often pitched two or three innings to get a save."
+  },
+  {
+   "q": "Which team won the 2005 World Series to end an 88-year drought?",
+   "choices": [
+    "Chicago Cubs",
+    "Boston Red Sox",
+    "Chicago White Sox",
+    "Houston Astros"
+   ],
+   "answer": "Chicago White Sox",
+   "reveal": "Their previous title came in 1917."
+  },
+  {
+   "q": "Which Hall of Famer was known as Mr. Tiger?",
+   "choices": [
+    "Alan Trammell",
+    "Hank Greenberg",
+    "Al Kaline",
+    "Lou Whitaker"
+   ],
+   "answer": "Al Kaline",
+   "reveal": "He spent all 22 of his seasons in Detroit."
+  },
+  {
+   "q": "Which team's 1950 pennant winners were called the Whiz Kids?",
+   "choices": [
+    "Philadelphia Phillies",
+    "Boston Braves",
+    "Brooklyn Dodgers",
+    "Cleveland Indians"
+   ],
+   "answer": "Philadelphia Phillies",
+   "reveal": "They were one of the youngest teams in baseball."
+  },
+  {
+   "q": "Which team played its home games in the Astrodome?",
+   "choices": [
+    "Houston Astros",
+    "Atlanta Braves",
+    "Texas Rangers",
+    "Kansas City Royals"
+   ],
+   "answer": "Houston Astros",
+   "reveal": "It opened in 1965 and was nicknamed the Eighth Wonder of the World."
+  },
+  {
+   "q": "Which Reds second baseman won back-to-back MVP awards in 1975 and 1976?",
+   "choices": [
+    "Johnny Bench",
+    "Tony Perez",
+    "Pete Rose",
+    "Joe Morgan"
+   ],
+   "answer": "Joe Morgan",
+   "reveal": "The Reds won the World Series both of those years."
+  },
+  {
+   "q": "Who set the single-season stolen base record with 118 in 1974?",
+   "choices": [
+    "Lou Brock",
+    "Joe Morgan",
+    "Maury Wills",
+    "Vince Coleman"
+   ],
+   "answer": "Lou Brock",
+   "reveal": "Rickey Henderson broke it with 130 in 1982 and holds the record now."
+  },
+  {
+   "q": "Who was Mark McGwire's Bash Brother on the Oakland A's?",
+   "choices": [
+    "Dave Stewart",
+    "Rickey Henderson",
+    "Dave Henderson",
+    "Jose Canseco"
+   ],
+   "answer": "Jose Canseco",
+   "reveal": "Their forearm bash after home runs gave them the name."
+  },
+  {
+   "q": "Which Giants first baseman was nicknamed Stretch?",
+   "choices": [
+    "Orlando Cepeda",
+    "Willie Mays",
+    "Willie McCovey",
+    "Will Clark"
+   ],
+   "answer": "Willie McCovey",
+   "reveal": "The water beyond the right-field wall in San Francisco is called McCovey Cove."
+  },
+  {
+   "q": "Which team was the first wild card to win the World Series, in 1997?",
+   "choices": [
+    "New York Yankees",
+    "Cleveland Indians",
+    "Anaheim Angels",
+    "Florida Marlins"
+   ],
+   "answer": "Florida Marlins",
+   "reveal": "They won it in just their fifth season."
+  },
+  {
+   "q": "Which team's Rally Monkey helped spark a World Series title in 2002?",
+   "choices": [
+    "Seattle Mariners",
+    "San Francisco Giants",
+    "Minnesota Twins",
+    "Anaheim Angels"
+   ],
+   "answer": "Anaheim Angels",
+   "reveal": "The monkey showed up on the stadium video board during comebacks."
+  },
+  {
+   "q": "Which 1980s Mets pitcher was nicknamed Doc?",
+   "choices": [
+    "Sid Fernandez",
+    "David Cone",
+    "Dwight Gooden",
+    "Ron Darling"
+   ],
+   "answer": "Dwight Gooden",
+   "reveal": "He went 24 and 4 in 1985."
+  },
+  {
+   "q": "Which team won 108 regular-season games in 2018 and finished it off with a title?",
+   "choices": [
+    "Houston Astros",
+    "Los Angeles Dodgers",
+    "Boston Red Sox",
+    "Milwaukee Brewers"
+   ],
+   "answer": "Boston Red Sox",
+   "reveal": "They beat the Dodgers in five games."
+  },
+  {
+   "q": "Who chased Mark McGwire in the 1998 home run race?",
+   "choices": [
+    "Greg Vaughn",
+    "Sammy Sosa",
+    "Barry Bonds",
+    "Ken Griffey Jr."
+   ],
+   "answer": "Sammy Sosa",
+   "reveal": "Sosa finished with 66."
+  },
+  {
+   "q": "Which Dodger hit the first walk-off grand slam in World Series history, in Game 1 in 2024?",
+   "choices": [
+    "Mookie Betts",
+    "Freddie Freeman",
+    "Shohei Ohtani",
+    "Max Muncy"
+   ],
+   "answer": "Freddie Freeman",
+   "reveal": "He was named World Series MVP."
+  },
+  {
+   "q": "Which Yankee, nicknamed Godzilla, was World Series MVP in 2009?",
+   "choices": [
+    "Robinson Cano",
+    "Alex Rodriguez",
+    "Hideki Matsui",
+    "Mark Teixeira"
+   ],
+   "answer": "Hideki Matsui",
+   "reveal": "He drove in six runs in the clinching Game 6."
+  },
+  {
+   "q": "Which team tied the record with 116 regular-season wins in 2001?",
+   "choices": [
+    "New York Yankees",
+    "Atlanta Braves",
+    "Oakland A's",
+    "Seattle Mariners"
+   ],
+   "answer": "Seattle Mariners",
+   "reveal": "They matched the 1906 Cubs."
+  },
+  {
+   "q": "Which Cardinals shortstop was nicknamed The Wizard?",
+   "choices": [
+    "Edgar Renteria",
+    "Ozzie Smith",
+    "Dal Maxvill",
+    "Garry Templeton"
+   ],
+   "answer": "Ozzie Smith",
+   "reveal": "He was famous for doing a backflip as he took the field."
+  },
+  {
+   "q": "In what year did regular-season interleague play begin?",
+   "choices": [
+    "1993",
+    "1997",
+    "2001",
+    "2005"
+   ],
+   "answer": "1997",
+   "reveal": "The first interleague game was Giants at Rangers."
+  },
+  {
+   "q": "Which team's famous 1927 lineup was called Murderers' Row?",
+   "choices": [
+    "Philadelphia A's",
+    "St. Louis Cardinals",
+    "Pittsburgh Pirates",
+    "New York Yankees"
+   ],
+   "answer": "New York Yankees",
+   "reveal": "Ruth and Gehrig hit back to back in that lineup."
+  },
+  {
+   "q": "The Washington Nationals were previously which team?",
+   "choices": [
+    "Washington Senators",
+    "Montreal Expos",
+    "Milwaukee Brewers",
+    "Florida Marlins"
+   ],
+   "answer": "Montreal Expos",
+   "reveal": "They moved to Washington in 2005."
+  },
+  {
+   "q": "Which Phillies slugger won the 2006 NL MVP with 58 home runs?",
+   "choices": [
+    "Jimmy Rollins",
+    "Ryan Howard",
+    "Pat Burrell",
+    "Chase Utley"
+   ],
+   "answer": "Ryan Howard",
+   "reveal": "He had won Rookie of the Year the season before."
+  },
+  {
+   "q": "Which Dodgers catcher won three National League MVP awards in the 1950s?",
+   "choices": [
+    "Johnny Roseboro",
+    "Jackie Robinson",
+    "Gil Hodges",
+    "Roy Campanella"
+   ],
+   "answer": "Roy Campanella",
+   "reveal": "He won in 1951, 1953 and 1955."
+  },
+  {
+   "q": "Which Yankees catcher and captain died in a plane crash in 1979?",
+   "choices": [
+    "Butch Wynegar",
+    "Elston Howard",
+    "Thurman Munson",
+    "Rick Cerone"
+   ],
+   "answer": "Thurman Munson",
+   "reveal": "The Yankees retired his number 15 right away."
+  },
+  {
+   "q": "In MLB extra innings today, where does each team start with a runner?",
+   "choices": [
+    "Second base",
+    "No one starts on base",
+    "First base",
+    "Third base"
+   ],
+   "answer": "Second base",
+   "reveal": "It became permanent for the regular season in 2023."
+  },
+  {
+   "q": "Who was the first pitcher to win the Cy Young Award in both leagues?",
+   "choices": [
+    "Roger Clemens",
+    "Gaylord Perry",
+    "Steve Carlton",
+    "Tom Seaver"
+   ],
+   "answer": "Gaylord Perry",
+   "reveal": "He won it with Cleveland in 1972 and San Diego in 1978."
+  },
+  {
+   "q": "Which White Sox slugger was nicknamed The Big Hurt?",
+   "choices": [
+    "Frank Thomas",
+    "Harold Baines",
+    "Carlton Fisk",
+    "Paul Konerko"
+   ],
+   "answer": "Frank Thomas",
+   "reveal": "He won back-to-back AL MVPs in 1993 and 1994."
+  },
+  {
+   "q": "Which manager guided Cincinnati to back-to-back titles in 1975 and 1976?",
+   "choices": [
+    "Pete Rose",
+    "Earl Weaver",
+    "Sparky Anderson",
+    "Dick Williams"
+   ],
+   "answer": "Sparky Anderson",
+   "reveal": "He later won a title with Detroit too."
+  },
+  {
+   "q": "Which team ended a 30-year championship wait in 2015?",
+   "choices": [
+    "Chicago Cubs",
+    "Toronto Blue Jays",
+    "Kansas City Royals",
+    "New York Mets"
+   ],
+   "answer": "Kansas City Royals",
+   "reveal": "Their previous title came in 1985."
+  }
+ ]
+}

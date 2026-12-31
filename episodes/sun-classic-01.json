@@ -1,0 +1,455 @@
+{
+ "theme": "mix",
+ "era": "classic",
+ "sport": "Baseball & Football",
+ "sport_label": "Mix",
+ "title": "Sunday Trivia Night",
+ "subtitle": "Baseball & Football Classics",
+ "youtube_title": "Sunday Trivia Night: Baseball & Football Classics",
+ "thumb_tag": "REAL FANS ONLY",
+ "intro": "It's Sunday, so we're doing both. Twenty football and twenty baseball questions from the glory years, from Concrete Charlie and the Marks Brothers to Stan the Man and Catfish Hunter. Keep score, and let's see how you do.",
+ "publish_at": "2027-01-03T20:07:00-05:00",
+ "questions": [
+  {
+   "q": "Which Rams receiver was nicknamed Crazy Legs?",
+   "choices": [
+    "Tom Fears",
+    "Elroy Hirsch",
+    "Del Shofner",
+    "Bob Boyd"
+   ],
+   "answer": "Elroy Hirsch",
+   "reveal": "His running style looked like his legs went in every direction."
+  },
+  {
+   "q": "Which A's pitcher was nicknamed Catfish?",
+   "choices": [
+    "Ken Holtzman",
+    "Vida Blue",
+    "Jim Hunter",
+    "Blue Moon Odom"
+   ],
+   "answer": "Jim Hunter",
+   "reveal": "Owner Charlie Finley gave him the nickname."
+  },
+  {
+   "q": "Which Raiders defensive end was nicknamed The Tooz?",
+   "choices": [
+    "Ted Hendricks",
+    "John Matuszak",
+    "Lyle Alzado",
+    "Otis Sistrunk"
+   ],
+   "answer": "John Matuszak",
+   "reveal": "He later became an actor, including in The Goonies."
+  },
+  {
+   "q": "Which manager was hired and fired by George Steinbrenner five times?",
+   "choices": [
+    "Lou Piniella",
+    "Yogi Berra",
+    "Billy Martin",
+    "Bob Lemon"
+   ],
+   "answer": "Billy Martin",
+   "reveal": "They kept making up and falling out."
+  },
+  {
+   "q": "Which Yankees shortstop was nicknamed The Scooter?",
+   "choices": [
+    "Frankie Crosetti",
+    "Phil Rizzuto",
+    "Tony Kubek",
+    "Bucky Dent"
+   ],
+   "answer": "Phil Rizzuto",
+   "reveal": "He later became a beloved Yankees broadcaster."
+  },
+  {
+   "q": "Which pitcher won 27 games in 1972 for a Phillies team that won only 59?",
+   "choices": [
+    "Jim Bunning",
+    "Rick Wise",
+    "Larry Christenson",
+    "Steve Carlton"
+   ],
+   "answer": "Steve Carlton",
+   "reveal": "That's nearly half of his team's wins."
+  },
+  {
+   "q": "Which coach founded both the Cleveland Browns and the Cincinnati Bengals?",
+   "choices": [
+    "Sam Wyche",
+    "Blanton Collier",
+    "Forrest Gregg",
+    "Paul Brown"
+   ],
+   "answer": "Paul Brown",
+   "reveal": "The Browns were named after him."
+  },
+  {
+   "q": "Which Cardinals legend was known as Stan the Man?",
+   "choices": [
+    "Stan Musial",
+    "Red Schoendienst",
+    "Ken Boyer",
+    "Enos Slaughter"
+   ],
+   "answer": "Stan Musial",
+   "reveal": "He finished with 3,630 hits, split evenly home and away."
+  },
+  {
+   "q": "Which knuckleballer, nicknamed Knucksie, won 318 games?",
+   "choices": [
+    "Charlie Hough",
+    "Tim Wakefield",
+    "Hoyt Wilhelm",
+    "Phil Niekro"
+   ],
+   "answer": "Phil Niekro",
+   "reveal": "He pitched until he was 48."
+  },
+  {
+   "q": "Which coach led the Steelers to four Super Bowl titles?",
+   "choices": [
+    "Mike Tomlin",
+    "Chuck Noll",
+    "Bill Cowher",
+    "Bud Carson"
+   ],
+   "answer": "Chuck Noll",
+   "reveal": "All four came in a six-season span."
+  },
+  {
+   "q": "Which Brewers star won MVP awards at two different positions?",
+   "choices": [
+    "Paul Molitor",
+    "Gorman Thomas",
+    "Robin Yount",
+    "Cecil Cooper"
+   ],
+   "answer": "Robin Yount",
+   "reveal": "He won at shortstop in 1982 and in center field in 1989."
+  },
+  {
+   "q": "Which Cleveland pitcher was nicknamed Rapid Robert?",
+   "choices": [
+    "Mike Garcia",
+    "Bob Lemon",
+    "Early Wynn",
+    "Bob Feller"
+   ],
+   "answer": "Bob Feller",
+   "reveal": "He joined the Navy during World War II at the peak of his career."
+  },
+  {
+   "q": "Which team did the 49ers beat in Super Bowl 16?",
+   "choices": [
+    "Denver Broncos",
+    "Cincinnati Bengals",
+    "Dallas Cowboys",
+    "Miami Dolphins"
+   ],
+   "answer": "Cincinnati Bengals",
+   "reveal": "It was the first of five Super Bowl titles for San Francisco."
+  },
+  {
+   "q": "Which coach was nicknamed The Tuna?",
+   "choices": [
+    "Bum Phillips",
+    "Jimmy Johnson",
+    "Bill Belichick",
+    "Bill Parcells"
+   ],
+   "answer": "Bill Parcells",
+   "reveal": "He won two Super Bowls with the Giants."
+  },
+  {
+   "q": "Frank Robinson won the 1966 Triple Crown with which team?",
+   "choices": [
+    "Cincinnati Reds",
+    "Cleveland Indians",
+    "Baltimore Orioles",
+    "Los Angeles Dodgers"
+   ],
+   "answer": "Baltimore Orioles",
+   "reveal": "He was the first player to win MVP in both leagues. Shohei Ohtani joined him in 2024."
+  },
+  {
+   "q": "Which Yankees lefty, Louisiana Lightning, went 25 and 3 in 1978?",
+   "choices": [
+    "Ed Figueroa",
+    "Ron Guidry",
+    "Tommy John",
+    "Sparky Lyle"
+   ],
+   "answer": "Ron Guidry",
+   "reveal": "He struck out 18 Angels in one game that year."
+  },
+  {
+   "q": "Miami receivers Mark Clayton and Mark Duper were known as what?",
+   "choices": [
+    "The Posse",
+    "The Smurfs",
+    "The Marks Brothers",
+    "The Killer B's"
+   ],
+   "answer": "The Marks Brothers",
+   "reveal": "They caught passes from Dan Marino."
+  },
+  {
+   "q": "Which Dodgers third baseman was nicknamed The Penguin?",
+   "choices": [
+    "Davey Lopes",
+    "Ron Cey",
+    "Bill Russell",
+    "Steve Garvey"
+   ],
+   "answer": "Ron Cey",
+   "reveal": "It came from his short, waddling running style."
+  },
+  {
+   "q": "Which Washington quarterback was nicknamed Slingin' Sammy?",
+   "choices": [
+    "Sonny Jurgensen",
+    "Sammy Baugh",
+    "Eddie LeBaron",
+    "Billy Kilmer"
+   ],
+   "answer": "Sammy Baugh",
+   "reveal": "Baugh also punted and played defense."
+  },
+  {
+   "q": "Bo Jackson played pro football for which team?",
+   "choices": [
+    "Chicago Bears",
+    "Kansas City Chiefs",
+    "Los Angeles Raiders",
+    "Tampa Bay Buccaneers"
+   ],
+   "answer": "Los Angeles Raiders",
+   "reveal": "He played baseball for the Royals at the same time."
+  },
+  {
+   "q": "Vince Lombardi coached one season for which team after leaving Green Bay?",
+   "choices": [
+    "New York Giants",
+    "Chicago Bears",
+    "Washington",
+    "Philadelphia Eagles"
+   ],
+   "answer": "Washington",
+   "reveal": "He gave Washington its first winning season in 14 years in 1969."
+  },
+  {
+   "q": "Which Eagles star, known as Concrete Charlie, was the last full-time two-way player?",
+   "choices": [
+    "Pete Retzlaff",
+    "Norm Van Brocklin",
+    "Tommy McDonald",
+    "Chuck Bednarik"
+   ],
+   "answer": "Chuck Bednarik",
+   "reveal": "He played center and linebacker for nearly the whole 1960 title game."
+  },
+  {
+   "q": "Which Twins slugger was nicknamed Killer?",
+   "choices": [
+    "Harmon Killebrew",
+    "Tony Oliva",
+    "Kent Hrbek",
+    "Bob Allison"
+   ],
+   "answer": "Harmon Killebrew",
+   "reveal": "He hit 573 home runs."
+  },
+  {
+   "q": "Who hit the walk-off home run that won the 1993 World Series?",
+   "choices": [
+    "John Olerud",
+    "Paul Molitor",
+    "Joe Carter",
+    "Roberto Alomar"
+   ],
+   "answer": "Joe Carter",
+   "reveal": "Toronto won back-to-back titles."
+  },
+  {
+   "q": "Which Yankees first baseman was nicknamed Donnie Baseball?",
+   "choices": [
+    "Bill Skowron",
+    "Don Mattingly",
+    "Tino Martinez",
+    "Chris Chambliss"
+   ],
+   "answer": "Don Mattingly",
+   "reveal": "He won the 1985 AL MVP."
+  },
+  {
+   "q": "Which Dallas defensive tackle was nicknamed Mr. Cowboy?",
+   "choices": [
+    "Jethro Pugh",
+    "Randy White",
+    "Bob Lilly",
+    "Too Tall Jones"
+   ],
+   "answer": "Bob Lilly",
+   "reveal": "He was the first player the Cowboys ever drafted."
+  },
+  {
+   "q": "Which Raiders quarterback was nicknamed The Mad Bomber?",
+   "choices": [
+    "George Blanda",
+    "Jim Plunkett",
+    "Daryle Lamonica",
+    "Ken Stabler"
+   ],
+   "answer": "Daryle Lamonica",
+   "reveal": "He loved to throw it deep on almost every down."
+  },
+  {
+   "q": "Which Eagles quarterback was called The Ultimate Weapon?",
+   "choices": [
+    "Randall Cunningham",
+    "Ron Jaworski",
+    "Bubby Brister",
+    "Rodney Peete"
+   ],
+   "answer": "Randall Cunningham",
+   "reveal": "He once punted 91 yards in a game."
+  },
+  {
+   "q": "Which Cubs outfielder won the 1987 NL MVP for a last-place team?",
+   "choices": [
+    "Andre Dawson",
+    "Leon Durham",
+    "Rick Sutcliffe",
+    "Ryne Sandberg"
+   ],
+   "answer": "Andre Dawson",
+   "reveal": "He handed the Cubs a blank contract and told them to fill in the amount."
+  },
+  {
+   "q": "Which Bears running back, remembered in the movie Brian's Song, died of cancer in 1970?",
+   "choices": [
+    "Gale Sayers",
+    "Rick Casares",
+    "Ronnie Bull",
+    "Brian Piccolo"
+   ],
+   "answer": "Brian Piccolo",
+   "reveal": "His friendship with Gale Sayers inspired the film."
+  },
+  {
+   "q": "Which Yankees pitcher was nicknamed The Chairman of the Board?",
+   "choices": [
+    "Whitey Ford",
+    "Don Larsen",
+    "Allie Reynolds",
+    "Vic Raschi"
+   ],
+   "answer": "Whitey Ford",
+   "reveal": "He won 236 games, all with the Yankees."
+  },
+  {
+   "q": "Which rookie kicked the winning field goal for the Colts in Super Bowl 5?",
+   "choices": [
+    "Lou Michaels",
+    "Jim O'Brien",
+    "Garo Yepremian",
+    "Toni Fritsch"
+   ],
+   "answer": "Jim O'Brien",
+   "reveal": "He hit it from 32 yards with five seconds left."
+  },
+  {
+   "q": "Which Brooklyn center fielder was called The Duke of Flatbush?",
+   "choices": [
+    "Carl Furillo",
+    "Gil Hodges",
+    "Duke Snider",
+    "Pee Wee Reese"
+   ],
+   "answer": "Duke Snider",
+   "reveal": "He hit 40 or more homers five straight years."
+  },
+  {
+   "q": "Which Cardinals manager was nicknamed The White Rat?",
+   "choices": [
+    "Whitey Herzog",
+    "Tony La Russa",
+    "Johnny Keane",
+    "Red Schoendienst"
+   ],
+   "answer": "Whitey Herzog",
+   "reveal": "His speedy teams played what fans called Whitey Ball."
+  },
+  {
+   "q": "Which Braves pitcher won 363 games, the most ever by a left-hander?",
+   "choices": [
+    "Tom Glavine",
+    "Lefty Grove",
+    "Warren Spahn",
+    "Steve Carlton"
+   ],
+   "answer": "Warren Spahn",
+   "reveal": "He won 20 games 13 times."
+  },
+  {
+   "q": "Which Orioles pitcher won three Cy Young Awards in the 1970s?",
+   "choices": [
+    "Mike Cuellar",
+    "Jim Palmer",
+    "Mike Flanagan",
+    "Dave McNally"
+   ],
+   "answer": "Jim Palmer",
+   "reveal": "He also did underwear ads that were everywhere in the '80s."
+  },
+  {
+   "q": "Which Steelers running back came back from serious wounds suffered in Vietnam to win four Super Bowls?",
+   "choices": [
+    "Frenchy Fuqua",
+    "Dwight White",
+    "Rocky Bleier",
+    "Sidney Thornton"
+   ],
+   "answer": "Rocky Bleier",
+   "reveal": "Doctors told him he might never walk normally again."
+  },
+  {
+   "q": "Which Packers running back was nicknamed The Golden Boy?",
+   "choices": [
+    "Paul Hornung",
+    "Jim Taylor",
+    "Elijah Pitts",
+    "Donny Anderson"
+   ],
+   "answer": "Paul Hornung",
+   "reveal": "Hornung won the Heisman at Notre Dame before starring in Green Bay."
+  },
+  {
+   "q": "Which Steelers middle linebacker was famous for his missing front teeth?",
+   "choices": [
+    "Joe Greene",
+    "Andy Russell",
+    "Jack Ham",
+    "Jack Lambert"
+   ],
+   "answer": "Jack Lambert",
+   "reveal": "He took his partial plate out before every game."
+  },
+  {
+   "q": "Which Washington rookie ran for 204 yards in Super Bowl 22?",
+   "choices": [
+    "Kelvin Bryant",
+    "George Rogers",
+    "Earnest Byner",
+    "Timmy Smith"
+   ],
+   "answer": "Timmy Smith",
+   "reveal": "It was a Super Bowl record."
+  }
+ ],
+ "hashtags": "#BaseballTrivia #FootballTrivia #SportsTrivia #TriviaNight"
+}

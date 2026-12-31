@@ -1,0 +1,454 @@
+{
+ "theme": "nfl",
+ "era": "mix",
+ "sport": "NFL",
+ "sport_label": "NFL",
+ "title": "NFL Trivia Night",
+ "subtitle": "Every Era",
+ "youtube_title": "NFL Trivia Night: Every Era",
+ "thumb_tag": "EVERY ERA",
+ "intro": "The Greatest Game Ever Played, the Epic in Miami, the Butt Fumble and the Double Doink. Forty NFL questions from every era of the game. Grab a pen, keep score, and let's kick it off.",
+ "publish_at": "2027-01-04T14:07:00-05:00",
+ "questions": [
+  {
+   "q": "The 1958 NFL title game, called the Greatest Game Ever Played, was the Colts against which team?",
+   "choices": [
+    "Cleveland Browns",
+    "New York Giants",
+    "Detroit Lions",
+    "Chicago Bears"
+   ],
+   "answer": "New York Giants",
+   "reveal": "It was the first NFL title game decided in overtime."
+  },
+  {
+   "q": "Which Hall of Fame linebacker of the 1985 Bears was nicknamed Samurai Mike?",
+   "choices": [
+    "Otis Wilson",
+    "Dick Butkus",
+    "Mike Singletary",
+    "Wilber Marshall"
+   ],
+   "answer": "Mike Singletary",
+   "reveal": "He was known for his wide-eyed stare before every snap."
+  },
+  {
+   "q": "Who intercepted Russell Wilson at the goal line to win Super Bowl 49?",
+   "choices": [
+    "Malcolm Butler",
+    "Devin McCourty",
+    "Brandon Browner",
+    "Darrelle Revis"
+   ],
+   "answer": "Malcolm Butler",
+   "reveal": "He was an undrafted rookie."
+  },
+  {
+   "q": "Who caught Joe Montana's game-winning touchdown pass in Super Bowl 23?",
+   "choices": [
+    "John Taylor",
+    "Jerry Rice",
+    "Roger Craig",
+    "Dwight Clark"
+   ],
+   "answer": "John Taylor",
+   "reveal": "It came with 34 seconds left against Cincinnati."
+  },
+  {
+   "q": "How many yards deep is an NFL end zone?",
+   "choices": [
+    "5",
+    "8",
+    "10",
+    "15"
+   ],
+   "answer": "10",
+   "reveal": "The full field is 120 yards counting both end zones."
+  },
+  {
+   "q": "Which quarterback was named MVP of Super Bowl 47 with the Ravens?",
+   "choices": [
+    "Ray Lewis",
+    "Anquan Boldin",
+    "Joe Flacco",
+    "Ray Rice"
+   ],
+   "answer": "Joe Flacco",
+   "reveal": "That's the game that had a 34-minute power outage."
+  },
+  {
+   "q": "Which coach's 'Playoffs?!' rant became famous in 2001?",
+   "choices": [
+    "Mike Ditka",
+    "Jim Mora",
+    "Herm Edwards",
+    "Dennis Green"
+   ],
+   "answer": "Jim Mora",
+   "reveal": "He was coaching the Colts at the time."
+  },
+  {
+   "q": "Which team did Kurt Warner take to a Super Bowl after his years with the Rams?",
+   "choices": [
+    "Seattle Seahawks",
+    "Arizona Cardinals",
+    "New York Giants",
+    "Kansas City Chiefs"
+   ],
+   "answer": "Arizona Cardinals",
+   "reveal": "Arizona lost Super Bowl 43 to Pittsburgh in the final seconds."
+  },
+  {
+   "q": "Which Browns quarterback played in 10 straight league championship games?",
+   "choices": [
+    "Otto Graham",
+    "Frank Ryan",
+    "Brian Sipe",
+    "Bernie Kosar"
+   ],
+   "answer": "Otto Graham",
+   "reveal": "Graham won seven of those titles in 10 seasons."
+  },
+  {
+   "q": "Which Seahawks linebacker was named MVP of Super Bowl 48?",
+   "choices": [
+    "Bruce Irvin",
+    "Malcolm Smith",
+    "K.J. Wright",
+    "Bobby Wagner"
+   ],
+   "answer": "Malcolm Smith",
+   "reveal": "Seattle beat Denver 43 to 8."
+  },
+  {
+   "q": "Which team's fans are known as Cheeseheads?",
+   "choices": [
+    "Wisconsin Badgers",
+    "Minnesota Vikings",
+    "Buffalo Bills",
+    "Green Bay Packers"
+   ],
+   "answer": "Green Bay Packers",
+   "reveal": "The foam cheese hats first showed up in 1987."
+  },
+  {
+   "q": "Which Dolphins fullback was named MVP of Super Bowl 8?",
+   "choices": [
+    "Bob Griese",
+    "Larry Csonka",
+    "Jim Kiick",
+    "Mercury Morris"
+   ],
+   "answer": "Larry Csonka",
+   "reveal": "Csonka ran for 145 yards against the Vikings."
+  },
+  {
+   "q": "Which team lost a January 2019 playoff game on the Double Doink missed field goal?",
+   "choices": [
+    "Baltimore Ravens",
+    "Dallas Cowboys",
+    "Chicago Bears",
+    "Seattle Seahawks"
+   ],
+   "answer": "Chicago Bears",
+   "reveal": "Cody Parkey's kick hit the upright and then the crossbar."
+  },
+  {
+   "q": "Joe Montana finished his career with which team?",
+   "choices": [
+    "Denver Broncos",
+    "Los Angeles Raiders",
+    "Kansas City Chiefs",
+    "Washington"
+   ],
+   "answer": "Kansas City Chiefs",
+   "reveal": "He led the Chiefs to the AFC title game in his first season there."
+  },
+  {
+   "q": "Which coach won three Super Bowls for Washington with three different starting quarterbacks?",
+   "choices": [
+    "Joe Gibbs",
+    "Marty Schottenheimer",
+    "George Allen",
+    "Norv Turner"
+   ],
+   "answer": "Joe Gibbs",
+   "reveal": "He won with Joe Theismann, Doug Williams and Mark Rypien."
+  },
+  {
+   "q": "Which Rams receiver capped a record-setting season by winning Super Bowl 56 MVP?",
+   "choices": [
+    "Robert Woods",
+    "Van Jefferson",
+    "Odell Beckham Jr.",
+    "Cooper Kupp"
+   ],
+   "answer": "Cooper Kupp",
+   "reveal": "He led the league in catches, yards and touchdowns that season."
+  },
+  {
+   "q": "Which team did the Chiefs beat in Super Bowl 57?",
+   "choices": [
+    "Tampa Bay Buccaneers",
+    "San Francisco 49ers",
+    "Philadelphia Eagles",
+    "Cincinnati Bengals"
+   ],
+   "answer": "Philadelphia Eagles",
+   "reveal": "Kansas City won 38 to 35 on a late field goal."
+  },
+  {
+   "q": "Which backup quarterback led the Bills back from 32 points down against the Oilers in January 1993?",
+   "choices": [
+    "Todd Collins",
+    "Jim Kelly",
+    "Rob Johnson",
+    "Frank Reich"
+   ],
+   "answer": "Frank Reich",
+   "reveal": "Fans in Buffalo simply call that game The Comeback."
+  },
+  {
+   "q": "Who was named NFL MVP for the 2024 season?",
+   "choices": [
+    "Josh Allen",
+    "Joe Burrow",
+    "Lamar Jackson",
+    "Saquon Barkley"
+   ],
+   "answer": "Josh Allen",
+   "reveal": "It was the Bills quarterback's first MVP award."
+  },
+  {
+   "q": "In the 1982 Epic in Miami playoff game, which Chargers tight end had to be helped off the field?",
+   "choices": [
+    "Eric Sievers",
+    "Pete Holohan",
+    "Charlie Joiner",
+    "Kellen Winslow"
+   ],
+   "answer": "Kellen Winslow",
+   "reveal": "He caught 13 passes and blocked a field goal before collapsing from exhaustion."
+  },
+  {
+   "q": "Who holds the NFL record for career sacks?",
+   "choices": [
+    "Bruce Smith",
+    "Reggie White",
+    "Lawrence Taylor",
+    "Michael Strahan"
+   ],
+   "answer": "Bruce Smith",
+   "reveal": "Smith finished with 200. Sacks became official in 1982."
+  },
+  {
+   "q": "Which team did the 1985 Bears beat in Super Bowl 20?",
+   "choices": [
+    "New England Patriots",
+    "Miami Dolphins",
+    "Los Angeles Rams",
+    "New York Giants"
+   ],
+   "answer": "New England Patriots",
+   "reveal": "Chicago won 46 to 10."
+  },
+  {
+   "q": "Eli Manning won Super Bowl MVP twice, both times against which team?",
+   "choices": [
+    "Pittsburgh Steelers",
+    "New England Patriots",
+    "Green Bay Packers",
+    "Baltimore Ravens"
+   ],
+   "answer": "New England Patriots",
+   "reveal": "He beat them after the 2007 and 2011 seasons."
+  },
+  {
+   "q": "Aaron Rodgers won his Super Bowl against which team?",
+   "choices": [
+    "Pittsburgh Steelers",
+    "Kansas City Chiefs",
+    "Denver Broncos",
+    "New England Patriots"
+   ],
+   "answer": "Pittsburgh Steelers",
+   "reveal": "Green Bay won Super Bowl 45 by 31 to 25."
+  },
+  {
+   "q": "Which Washington running back, known as The Diesel, was MVP of Super Bowl 17?",
+   "choices": [
+    "Earnest Byner",
+    "Joe Washington",
+    "John Riggins",
+    "George Rogers"
+   ],
+   "answer": "John Riggins",
+   "reveal": "His 43-yard touchdown run on fourth down sealed it."
+  },
+  {
+   "q": "Which Hall of Fame cornerback was nicknamed Prime Time?",
+   "choices": [
+    "Rod Woodson",
+    "Aeneas Williams",
+    "Darrell Green",
+    "Deion Sanders"
+   ],
+   "answer": "Deion Sanders",
+   "reveal": "He also played Major League Baseball at the same time."
+  },
+  {
+   "q": "Which Patriots receiver set the single-season record with 23 touchdown catches in 2007?",
+   "choices": [
+    "Wes Welker",
+    "Randy Moss",
+    "Deion Branch",
+    "Troy Brown"
+   ],
+   "answer": "Randy Moss",
+   "reveal": "It broke Jerry Rice's mark of 22 from 1987."
+  },
+  {
+   "q": "Which team did Drew Brees play for before joining the Saints?",
+   "choices": [
+    "San Diego Chargers",
+    "Indianapolis Colts",
+    "Miami Dolphins",
+    "Arizona Cardinals"
+   ],
+   "answer": "San Diego Chargers",
+   "reveal": "He signed with New Orleans in 2006 after a shoulder injury."
+  },
+  {
+   "q": "In what year did the NFL move to a 17-game regular season?",
+   "choices": [
+    "2016",
+    "2019",
+    "2021",
+    "2023"
+   ],
+   "answer": "2021",
+   "reveal": "Teams had played 16 games since 1978."
+  },
+  {
+   "q": "Which Bears star returned the opening kickoff of Super Bowl 41 for a touchdown?",
+   "choices": [
+    "Devin Hester",
+    "Bernard Berrian",
+    "Brian Urlacher",
+    "Thomas Jones"
+   ],
+   "answer": "Devin Hester",
+   "reveal": "It took him about 14 seconds."
+  },
+  {
+   "q": "Which running back was nicknamed Beast Mode?",
+   "choices": [
+    "Marshawn Lynch",
+    "Adrian Peterson",
+    "Jerome Bettis",
+    "Brandon Jacobs"
+   ],
+   "answer": "Marshawn Lynch",
+   "reveal": "His 2011 Beast Quake run literally registered on a seismograph."
+  },
+  {
+   "q": "Which 49ers receiver made The Catch II against the Packers in January 1999?",
+   "choices": [
+    "Jerry Rice",
+    "Terrell Owens",
+    "Brent Jones",
+    "J.J. Stokes"
+   ],
+   "answer": "Terrell Owens",
+   "reveal": "Steve Young hit him in traffic with three seconds left."
+  },
+  {
+   "q": "Which Raiders quarterback was named MVP of Super Bowl 15?",
+   "choices": [
+    "Daryle Lamonica",
+    "Ken Stabler",
+    "Jim Plunkett",
+    "Marc Wilson"
+   ],
+   "answer": "Jim Plunkett",
+   "reveal": "Plunkett had been a backup before taking over that season."
+  },
+  {
+   "q": "What does a referee signal by raising both arms straight up?",
+   "choices": [
+    "Safety",
+    "Timeout",
+    "Touchdown",
+    "Incomplete pass"
+   ],
+   "answer": "Touchdown",
+   "reveal": "A safety is signaled with the palms pressed together over the head."
+  },
+  {
+   "q": "Which team won the very first AFL Championship Game, in 1961?",
+   "choices": [
+    "Dallas Texans",
+    "Houston Oilers",
+    "Los Angeles Chargers",
+    "Buffalo Bills"
+   ],
+   "answer": "Houston Oilers",
+   "reveal": "Houston beat the Chargers for the 1960 AFL title."
+  },
+  {
+   "q": "Which Cowboys running back went 99 yards for a touchdown in 1983?",
+   "choices": [
+    "Emmitt Smith",
+    "Herschel Walker",
+    "Tony Dorsett",
+    "Calvin Hill"
+   ],
+   "answer": "Tony Dorsett",
+   "reveal": "Derrick Henry matched that 99-yard run in 2018."
+  },
+  {
+   "q": "Which Raiders receiver was named MVP of Super Bowl 11?",
+   "choices": [
+    "Cliff Branch",
+    "Dave Casper",
+    "Ken Stabler",
+    "Fred Biletnikoff"
+   ],
+   "answer": "Fred Biletnikoff",
+   "reveal": "He was famous for the sticky stickum on his hands."
+  },
+  {
+   "q": "Which coach led the Minnesota Vikings to four Super Bowls?",
+   "choices": [
+    "Norm Van Brocklin",
+    "Jerry Burns",
+    "Dennis Green",
+    "Bud Grant"
+   ],
+   "answer": "Bud Grant",
+   "reveal": "Grant's teams were famous for never using sideline heaters."
+  },
+  {
+   "q": "Which team's Steve Young threw six touchdown passes in Super Bowl 29?",
+   "choices": [
+    "San Diego Chargers",
+    "Dallas Cowboys",
+    "San Francisco 49ers",
+    "Tampa Bay Buccaneers"
+   ],
+   "answer": "San Francisco 49ers",
+   "reveal": "He was named the game's MVP."
+  },
+  {
+   "q": "Which Jets quarterback ran into his own lineman's backside in the 2012 Butt Fumble?",
+   "choices": [
+    "Chad Pennington",
+    "Mark Sanchez",
+    "Tim Tebow",
+    "Geno Smith"
+   ],
+   "answer": "Mark Sanchez",
+   "reveal": "It happened on Thanksgiving night against the Patriots."
+  }
+ ]
+}

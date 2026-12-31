@@ -1,0 +1,454 @@
+{
+ "theme": "mlb",
+ "era": "mix",
+ "sport": "Baseball",
+ "sport_label": "MLB",
+ "title": "Baseball Trivia Night",
+ "subtitle": "Then & Now",
+ "youtube_title": "Baseball Trivia: Then & Now",
+ "thumb_tag": "THEN & NOW",
+ "intro": "From Brooks Robinson's glove and the 35 and 5 Tigers to Ohtani's 50-50 season, this is baseball from every era. Forty questions. Grab a pen, keep score, and let's play two.",
+ "publish_at": "2027-01-03T14:07:00-05:00",
+ "questions": [
+  {
+   "q": "In 2021, which team was under .500 in early August and still won the World Series?",
+   "choices": [
+    "Tampa Bay Rays",
+    "Los Angeles Dodgers",
+    "Houston Astros",
+    "Atlanta Braves"
+   ],
+   "answer": "Atlanta Braves",
+   "reveal": "They beat Houston in six games."
+  },
+  {
+   "q": "The Dodgers won their only World Series in Brooklyn in which year?",
+   "choices": [
+    "1947",
+    "1952",
+    "1955",
+    "1956"
+   ],
+   "answer": "1955",
+   "reveal": "They finally beat the Yankees after losing to them five times."
+  },
+  {
+   "q": "What major rule did MLB add in 2023 to speed up games?",
+   "choices": [
+    "Automatic intentional walks",
+    "A pitch clock",
+    "Electronic strike zones",
+    "Seven-inning games"
+   ],
+   "answer": "A pitch clock",
+   "reveal": "Average game times dropped by about 25 minutes."
+  },
+  {
+   "q": "Which Giants Hall of Famer was known for his sky-high leg kick?",
+   "choices": [
+    "Gaylord Perry",
+    "Juan Marichal",
+    "Vida Blue",
+    "Willie McCovey"
+   ],
+   "answer": "Juan Marichal",
+   "reveal": "Marichal won 243 games with that famous delivery."
+  },
+  {
+   "q": "Which Phillies closer was a perfect 48 for 48 in save chances in 2008, playoffs included?",
+   "choices": [
+    "Brad Lidge",
+    "Jonathan Papelbon",
+    "Ryan Madson",
+    "Billy Wagner"
+   ],
+   "answer": "Brad Lidge",
+   "reveal": "He dropped to his knees after the final out of the World Series."
+  },
+  {
+   "q": "How many balls make a walk?",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "4",
+   "reveal": "Back in the 1880s, it took as many as nine."
+  },
+  {
+   "q": "Which Phillies Hall of Famer led the National League in home runs eight times?",
+   "choices": [
+    "Dick Allen",
+    "Mike Schmidt",
+    "Greg Luzinski",
+    "Ryan Howard"
+   ],
+   "answer": "Mike Schmidt",
+   "reveal": "Schmidt finished with 548 career homers."
+  },
+  {
+   "q": "In the 2019 World Series, the road team won all seven games. Which team won the title?",
+   "choices": [
+    "Washington Nationals",
+    "Houston Astros",
+    "Los Angeles Dodgers",
+    "Atlanta Braves"
+   ],
+   "answer": "Washington Nationals",
+   "reveal": "It was the franchise's first World Series title."
+  },
+  {
+   "q": "Which Red Sox slugger was known as Big Papi?",
+   "choices": [
+    "Manny Ramirez",
+    "David Ortiz",
+    "Mo Vaughn",
+    "Kevin Youkilis"
+   ],
+   "answer": "David Ortiz",
+   "reveal": "He won three World Series with Boston."
+  },
+  {
+   "q": "Which A's general manager was the subject of the book and movie Moneyball?",
+   "choices": [
+    "Billy Beane",
+    "Sandy Alderson",
+    "Brian Cashman",
+    "Theo Epstein"
+   ],
+   "answer": "Billy Beane",
+   "reveal": "Brad Pitt played him in the 2011 movie."
+  },
+  {
+   "q": "Which Yankee hit 62 home runs in 2022 to set the American League record?",
+   "choices": [
+    "Giancarlo Stanton",
+    "Gleyber Torres",
+    "Aaron Judge",
+    "Anthony Rizzo"
+   ],
+   "answer": "Aaron Judge",
+   "reveal": "He passed Roger Maris's 61."
+  },
+  {
+   "q": "Nolan Ryan threw his seventh no-hitter in 1991 for which team?",
+   "choices": [
+    "California Angels",
+    "Texas Rangers",
+    "Houston Astros",
+    "New York Mets"
+   ],
+   "answer": "Texas Rangers",
+   "reveal": "He was 44 years old."
+  },
+  {
+   "q": "The Astros' 2017 sign-stealing scandal involved a camera and what?",
+   "choices": [
+    "Whistling from the dugout",
+    "Banging on a trash can",
+    "Flashing a scoreboard light",
+    "Texting the batter"
+   ],
+   "answer": "Banging on a trash can",
+   "reveal": "Bangs told hitters what pitch was coming."
+  },
+  {
+   "q": "Which pitcher won four straight Cy Young Awards from 1992 to 1995?",
+   "choices": [
+    "Greg Maddux",
+    "Tom Glavine",
+    "Roger Clemens",
+    "Randy Johnson"
+   ],
+   "answer": "Greg Maddux",
+   "reveal": "He won the first with the Cubs and the next three with Atlanta."
+  },
+  {
+   "q": "Which Mets ace was nicknamed Tom Terrific?",
+   "choices": [
+    "Tom Glavine",
+    "Tom Gordon",
+    "Tom Seaver",
+    "Tommy John"
+   ],
+   "answer": "Tom Seaver",
+   "reveal": "Seaver led the 1969 Miracle Mets."
+  },
+  {
+   "q": "Who tripled to tie Game 6 of the 2011 World Series and then won it with a home run?",
+   "choices": [
+    "Lance Berkman",
+    "Yadier Molina",
+    "David Freese",
+    "Allen Craig"
+   ],
+   "answer": "David Freese",
+   "reveal": "He grew up just outside St. Louis."
+  },
+  {
+   "q": "Which Red Sox outfielder won the Triple Crown in 1967?",
+   "choices": [
+    "Fred Lynn",
+    "Tony Conigliaro",
+    "Jim Rice",
+    "Carl Yastrzemski"
+   ],
+   "answer": "Carl Yastrzemski",
+   "reveal": "No American Leaguer did it again until Miguel Cabrera in 2012."
+  },
+  {
+   "q": "Which Yankees shortstop was known simply as The Captain?",
+   "choices": [
+    "Tony Kubek",
+    "Alex Rodriguez",
+    "Derek Jeter",
+    "Bucky Dent"
+   ],
+   "answer": "Derek Jeter",
+   "reveal": "He finished with 3,465 hits."
+  },
+  {
+   "q": "The Cubs' 2016 World Series title ended a drought of how many years?",
+   "choices": [
+    "86",
+    "94",
+    "100",
+    "108"
+   ],
+   "answer": "108",
+   "reveal": "Their previous title came in 1908."
+  },
+  {
+   "q": "Who managed the Dodgers for 21 seasons and said he bled Dodger blue?",
+   "choices": [
+    "Walter Alston",
+    "Tommy Lasorda",
+    "Dave Roberts",
+    "Leo Durocher"
+   ],
+   "answer": "Tommy Lasorda",
+   "reveal": "Lasorda won World Series titles in 1981 and 1988."
+  },
+  {
+   "q": "Which pitcher was World Series MVP for the 1985 Royals?",
+   "choices": [
+    "Dan Quisenberry",
+    "Charlie Leibrandt",
+    "Bret Saberhagen",
+    "Mark Gubicza"
+   ],
+   "answer": "Bret Saberhagen",
+   "reveal": "He was just 21 and became a father during the Series."
+  },
+  {
+   "q": "Which Giants pitcher was named World Series MVP in 2014?",
+   "choices": [
+    "Sergio Romo",
+    "Madison Bumgarner",
+    "Matt Cain",
+    "Tim Lincecum"
+   ],
+   "answer": "Madison Bumgarner",
+   "reveal": "He threw five shutout innings in relief in Game 7."
+  },
+  {
+   "q": "Which pitcher threw 10 shutout innings to win Game 7 of the 1991 World Series?",
+   "choices": [
+    "John Smoltz",
+    "Frank Viola",
+    "Kevin Tapani",
+    "Jack Morris"
+   ],
+   "answer": "Jack Morris",
+   "reveal": "The Twins won it 1 to nothing in the 10th."
+  },
+  {
+   "q": "Which player became the first to hit 50 home runs and steal 50 bases in a season, in 2024?",
+   "choices": [
+    "Ronald Acuna Jr.",
+    "Aaron Judge",
+    "Shohei Ohtani",
+    "Bobby Witt Jr."
+   ],
+   "answer": "Shohei Ohtani",
+   "reveal": "He did it in his first season with the Dodgers."
+  },
+  {
+   "q": "Which Blue Jays slugger's bat flip after a 2015 playoff home run became famous?",
+   "choices": [
+    "Edwin Encarnacion",
+    "Josh Donaldson",
+    "Jose Bautista",
+    "Troy Tulowitzki"
+   ],
+   "answer": "Jose Bautista",
+   "reveal": "It came in Game 5 of the ALDS against Texas."
+  },
+  {
+   "q": "Which Yankees pitcher threw a perfect game in May 1998?",
+   "choices": [
+    "David Cone",
+    "David Wells",
+    "Andy Pettitte",
+    "Orlando Hernandez"
+   ],
+   "answer": "David Wells",
+   "reveal": "Wells later said he was a little hungover that day."
+  },
+  {
+   "q": "Albert Pujols won two World Series with which team?",
+   "choices": [
+    "St. Louis Cardinals",
+    "Los Angeles Angels",
+    "Houston Astros",
+    "Los Angeles Dodgers"
+   ],
+   "answer": "St. Louis Cardinals",
+   "reveal": "He won in 2006 and 2011."
+  },
+  {
+   "q": "Which Twins star won seven batting titles?",
+   "choices": [
+    "Kirby Puckett",
+    "Rod Carew",
+    "Tony Oliva",
+    "Joe Mauer"
+   ],
+   "answer": "Rod Carew",
+   "reveal": "He hit .388 in 1977."
+  },
+  {
+   "q": "Which team won three straight World Series from 1972 to 1974?",
+   "choices": [
+    "New York Yankees",
+    "Cincinnati Reds",
+    "Oakland A's",
+    "Baltimore Orioles"
+   ],
+   "answer": "Oakland A's",
+   "reveal": "Those mustached A's had Reggie Jackson, Catfish Hunter and Rollie Fingers."
+  },
+  {
+   "q": "Which shortstop won World Series MVP with both the Dodgers and the Rangers?",
+   "choices": [
+    "Trea Turner",
+    "Marcus Semien",
+    "Francisco Lindor",
+    "Corey Seager"
+   ],
+   "answer": "Corey Seager",
+   "reveal": "He won it in 2020 and again in 2023."
+  },
+  {
+   "q": "What do you call a hitter who can bat from both sides of the plate?",
+   "choices": [
+    "A two-way player",
+    "A switch hitter",
+    "A pinch hitter",
+    "A utility man"
+   ],
+   "answer": "A switch hitter",
+   "reveal": "Mickey Mantle was the greatest switch hitter of his era."
+  },
+  {
+   "q": "Which team was nicknamed Harvey's Wallbangers in 1982?",
+   "choices": [
+    "Boston Red Sox",
+    "California Angels",
+    "Milwaukee Brewers",
+    "Detroit Tigers"
+   ],
+   "answer": "Milwaukee Brewers",
+   "reveal": "Manager Harvey Kuenn's Brewers led the majors in home runs."
+  },
+  {
+   "q": "In 1990, Ken Griffey Jr. and his father became the first father and son to do what?",
+   "choices": [
+    "Play on the same team",
+    "Both win MVP awards",
+    "Face each other in a World Series",
+    "Both make the Hall of Fame"
+   ],
+   "answer": "Play on the same team",
+   "reveal": "They even hit back-to-back home runs for Seattle that September."
+  },
+  {
+   "q": "Which Mariners ace, known as King, threw a perfect game in 2012?",
+   "choices": [
+    "Hisashi Iwakuma",
+    "Jamie Moyer",
+    "Felix Hernandez",
+    "Randy Johnson"
+   ],
+   "answer": "Felix Hernandez",
+   "reveal": "Fans in the King's Court section held up K cards for every strikeout."
+  },
+  {
+   "q": "Which Yankees slugger was nicknamed The Commerce Comet?",
+   "choices": [
+    "Yogi Berra",
+    "Mickey Mantle",
+    "Whitey Ford",
+    "Roger Maris"
+   ],
+   "answer": "Mickey Mantle",
+   "reveal": "Mantle grew up in Commerce, Oklahoma."
+  },
+  {
+   "q": "Which Royals star hit .390 in 1980?",
+   "choices": [
+    "George Brett",
+    "Frank White",
+    "Willie Wilson",
+    "Hal McRae"
+   ],
+   "answer": "George Brett",
+   "reveal": "He was flirting with .400 into September."
+  },
+  {
+   "q": "Who hit the bloop single off Mariano Rivera to win Game 7 of the 2001 World Series?",
+   "choices": [
+    "Steve Finley",
+    "Craig Counsell",
+    "Luis Gonzalez",
+    "Mark Grace"
+   ],
+   "answer": "Luis Gonzalez",
+   "reveal": "Arizona won its first title in just its fourth season."
+  },
+  {
+   "q": "Which Orioles third baseman was called The Human Vacuum Cleaner?",
+   "choices": [
+    "Graig Nettles",
+    "Ron Santo",
+    "Mike Schmidt",
+    "Brooks Robinson"
+   ],
+   "answer": "Brooks Robinson",
+   "reveal": "He won 16 straight Gold Gloves."
+  },
+  {
+   "q": "The 1984 Detroit Tigers famously started the season with what record?",
+   "choices": [
+    "30-10",
+    "33-7",
+    "35-5",
+    "40-8"
+   ],
+   "answer": "35-5",
+   "reveal": "They went on to win the World Series."
+  },
+  {
+   "q": "Who set the modern record with a .424 batting average in 1924?",
+   "choices": [
+    "Ty Cobb",
+    "Rogers Hornsby",
+    "Ted Williams",
+    "George Sisler"
+   ],
+   "answer": "Rogers Hornsby",
+   "reveal": "Hornsby hit over .400 three times in the 1920s."
+  }
+ ]
+}
