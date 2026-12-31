@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths: ['episodes/**']
+  schedule:
+    - cron: '7 9 * * *'
   workflow_dispatch:
     inputs:
       episodes:
@@ -30,6 +32,9 @@ jobs:
         run: |
           if [ -n "${{ github.event.inputs.episodes }}" ]; then
             echo "list=${{ github.event.inputs.episodes }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            # YouTube allows only ~4 long uploads a day on top of Shorts: release up to 4 held episodes daily.
+            echo "list=$(ls pending/*.json 2>/dev/null | sort | head -4 | tr '\n' ' ')" >> $GITHUB_OUTPUT
           else
             echo "list=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'episodes/*.json' | tr '\n' ' ')" >> $GITHUB_OUTPUT
           fi
@@ -66,6 +71,12 @@ jobs:
               --form-string "tags=$(jq -r .tags $m)" --form-string "questions=$(jq -r .questions $m)"
             echo; echo "handed off $ep"
           done
+      - name: Move released episodes out of pending
+        if: steps.pick.outputs.list != '' && github.event_name == 'schedule'
+        run: |
+          for ep in ${{ steps.pick.outputs.list }}; do git mv "$ep" "episodes/$(basename $ep)"; done
+          git -c user.name="Box Score Trivia" -c user.email="bst-bot@users.noreply.github.com" commit -qm "Released held episodes for upload"
+          git push -q origin HEAD:main
       - name: Keep a copy on the renders branch
         if: steps.pick.outputs.list != ''
         run: |
