@@ -109,6 +109,7 @@ def centered(d, y, lines, font, fill, spacing=1.18):
 
 def header(d, ep, label):
     d.text((70, 52), 'BOX SCORE TRIVIA', font=ANTON(46), fill=T['accent'])
+    d.text((70, 112), 'Play free daily games: boxscoretrivia.com', font=SEMI(26), fill=T['dim'])
     d.text((W - 70, 52), ep['title'].upper(), font=ANTON(46), fill=T['text'], anchor='ra')
     if label:
         d.text((W / 2, 58), label, font=BOLD(34), fill=T['dim'], anchor='ma')
@@ -225,7 +226,7 @@ def build(ep, out):
     qs = ep['questions']; total = len(qs)
     mark('Intro')
     say_over(title_card(ep, 'BOX SCORE TRIVIA', ep['title'], ep['subtitle'], 'Grab a pen and keep score'),
-             ep.get('intro', f"Only true {ep['sport'].lower()} fans get all {total} of these. Grab a pen, keep score, and let's see how many you can get. Here we go."), 1.0)
+             ep.get('intro', f"Only true {ep['sport'].lower()} fans get all {total} of these. Grab a pen, keep score, and let's see how many you can get. Here we go.") + ' And after this, play our free daily trivia games at box score trivia dot com.', 1.0)
     for n, q in enumerate(qs, 1):
         if n == 1 or (n - 1) % 10 == 0: mark(f'Questions {n}-{min(n + 9, total)}')
         opts = '; '.join(f'{LETTERS[i]}, {c}' for i, c in enumerate(q['choices'][:-1])) + f'; or {LETTERS[len(q["choices"]) - 1]}, {q["choices"][-1]}?'
@@ -239,8 +240,8 @@ def build(ep, out):
         clip = clip[:int(lead * SR) * 2] + mix(clip[int(lead * SR) * 2:], v)
         add(question_card(ep, n, total, q, 'reveal'), len(clip) / 2 / SR); audio.extend(clip)
         if n == total // 2 and total >= 8:
-            say_over(title_card(ep, 'HALFTIME', f'{n} down, {total - n} to go', 'How many have you got so far?', 'Keep score: tell us in the comments'),
-                     f"That's halftime. {n} down, {total - n} to go. How many have you got so far? Keep that number, the back half gets tougher.", 0.8)
+            say_over(title_card(ep, 'HALFTIME', f'{n} down, {total - n} to go', 'How many have you got so far?', 'Free daily games: boxscoretrivia.com'),
+                     f"That's halftime. {n} down, {total - n} to go. How many have you got so far? Keep that number, the back half gets tougher. And remember, there are new free trivia games every day at box score trivia dot com.", 0.8)
     mark('Final score')
     say_over(title_card(ep, 'FINAL SCORE', 'How many did you get?', 'Tell me your score and your team in the comments.', 'Play free daily games: boxscoretrivia.com'),
              ep.get('outro', f"That's all {total}. How many did you get? Tell me your score, and your team, in the comments. And if you want more, play our free daily games at box score trivia dot com."), 2.0)
@@ -263,9 +264,13 @@ def thumbnail(ep, path):
     n = len(ep['questions'])
     d.text((640, 70), ep.get('sport', '').upper() + ' TRIVIA NIGHT', font=ANTON(96), fill=T['accent'], anchor='ma')
     d.text((640, 200), f'{n} QUESTIONS', font=ANTON(210), fill=T['text'], anchor='ma')
+    import hashlib
+    tags = {'classic': ['HOW MANY CAN YOU GET?', 'OLD SCHOOL EDITION', 'REAL FANS ONLY', 'THE GLORY YEARS'],
+            'mix': ['THEN & NOW', 'OLD SCHOOL TO TODAY', 'EVERY ERA', 'HOW MANY CAN YOU GET?']}[ep.get('era', 'classic')]
+    tag = ep.get('thumb_tag') or tags[int(hashlib.md5(ep.get('youtube_title', ep['title']).encode()).hexdigest(), 16) % len(tags)]
     rrect(d, (240, 500, 1040, 610), T['accent'], None, 0, 30)
-    d.text((640, 555), 'HOW MANY CAN YOU GET?', font=ANTON(64), fill=T['badge_txt'] if lum(T['accent']) < 140 else shade(T['bot'], 0.6), anchor='mm')
-    d.text((640, 660), 'BOX SCORE TRIVIA', font=ANTON(40), fill=T['dim'], anchor='mm')
+    d.text((640, 555), tag, font=ANTON(64), fill=T['badge_txt'] if lum(T['accent']) < 140 else shade(T['bot'], 0.6), anchor='mm')
+    d.text((640, 662), 'BOX SCORE TRIVIA  ·  BOXSCORETRIVIA.COM', font=ANTON(36), fill=T['dim'], anchor='mm')
     img.convert('RGB').save(path, quality=92)
 
 def ts(sec):
@@ -274,7 +279,7 @@ def ts(sec):
 def description(ep, chapters, minutes):
     n = len(ep['questions'])
     lines = [ep.get('intro', ''), '',
-             'Play free daily sports trivia games: https://boxscoretrivia.com', '',
+             'Play free daily sports trivia games (Scoregories, Daily Darts, Crosscourt): https://boxscoretrivia.com', '',
              'Chapters:'] + [f'{ts(t)} {label}' for t, label in chapters] + ['',
              'How many did you get? Tell me your score and your team in the comments.', '',
              f"#{ep.get('sport', 'Sports').replace(' ', '')}Trivia #SportsTrivia #TriviaNight"]
